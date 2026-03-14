@@ -1,0 +1,1594 @@
+{
+  "location": {
+    "label": "Address",
+    "error": "Please select a city!",
+    "error1": "Please select a district!",
+    "error2": "Please select a ward!",
+    "error3": "Please enter an address!",
+    "placeholder": "Select a city",
+    "placeholder1": "Select a district",
+    "placeholder2": "Select a ward",
+    "placeholder3": "Enter an address"
+  },
+  "common": {
+    "confirm": "Confirm",
+    "noData": "No Data",
+    "actions": "Actions",
+    "deleteLabel": "Delete",
+    "cancel": "Cancel",
+    "reload": "Reload page",
+    "somethingWrong": "An Error Occurred",
+    "error": {
+      "unknown": "Unknown error",
+      "general": "An Unexpected Error Occurred",
+      "server": "There is an error from the system server.",
+      "timeout": "The connection to the server is taking too long, please check your connection and try again. Thank you!"
+    },
+    "preview": "Preview",
+    "upload": "Upload",
+    "uploadFile": {
+      "jpgPngOnly": "Only JPG/PNG files are allowed!",
+      "sizeLimitError": "Image size must be less than 5MB!",
+      "noValidFiles": "No valid image files to upload"
+    },
+    "qr": {
+      "static": "Static QR",
+      "dynamic": "Dynamic QR"
+    },
+    "type": {
+      "PAYOUT": "Payout",
+      "PAYIN": "Payin",
+      "SETTLEMENT": "Settlement",
+      "STAFF": "Staff",
+      "ACTIVE": "Active",
+      "INACTIVE": "Inactive",
+      "REFUND": "Refund",
+      "TOP_UP": "Topup"
+    },
+    "method": {
+      "VIETQR": "Scan QR Code",
+      "DOMESTIC_CARD": "ATM Card",
+      "INTERNATIONAL_CARD": "International Card",
+      "MOMO": "Momo E-Wallet",
+      "ZALO": "ZaloPay E-Wallet",
+      "MOCA": "Moca E-Wallet",
+      "SHPP": "ShopeePay E-Wallet",
+      "VTTP": "ViettelPay E-Wallet"
+    },
+    "role": {
+      "business": {
+        "1": "Personal",
+        "2": "Business",
+        "3": "Company"
+      },
+      "settlement": {
+        "PENDING": "Pending",
+        "PAID": "Paid",
+        "WAITING": "Waiting"
+      },
+      "payout": {
+        "PENDING": "Pending",
+        "SUCCEEDED": "Succeeded",
+        "PROCESSING": "Processing",
+        "FAILED": "Failed",
+        "APPROVED": "Approved"
+      },
+      "payment": {
+        "PENDING": "Waiting for payment",
+        "SUCCEEDED": "Succeeded",
+        "CANCELED": "Canceled",
+        "REFUNDED": "Refunded",
+        "FAILED": "Failed",
+        "EXPIRED": "Expired"
+      }
+    },
+    "filter": {
+      "search": "Search",
+      "clear": "Clear"
+    },
+    "export": "Export",
+    "export_error": "There was an error exporting the file",
+    "update": "Update",
+    "detail": "Detail",
+    "yes": "Yes",
+    "no": "No",
+    "create": "Create",
+    "save": "Save",
+    "send": "Send"
+  },
+  "header": {
+    "dropdown": {
+      "1": "Change password",
+      "2": "Logout"
+    }
+  },
+  "changePassword": {
+    "title": "Change password",
+    "form": {
+      "1": "Old password",
+      "2": "New password",
+      "3": "Re-enter the new password"
+    },
+    "error": "Please enter password!",
+    "button": "Submit"
+  },
+  "signin": {
+    "title": "Sign In",
+    "username": {
+      "title": "Username",
+      "placeholder": "Enter your username"
+    },
+    "password": {
+      "title": "Password"
+    },
+    "button": "Sign In"
+  },
+  "accountInfo": {
+    "title": "Business Info",
+    "nav": {
+      "title": "Account navigation",
+      "helper": "Choose a section to manage. Write actions stay limited until KYC is verified.",
+      "kyc": "KYC onboarding",
+      "profile": "Merchant profile",
+      "password": "Change password",
+      "integration": "Integration key"
+    }
+  },
+  "accountKyc": {
+    "title": "Merchant KYC onboarding",
+    "description": "Complete KYC to unlock all write actions in the merchant console.",
+    "submit": "Submit KYC",
+    "submitting": "Submitting KYC...",
+    "submitSuccess": "KYC submitted successfully. Status sync is in progress.",
+    "verifiedNote": "KYC is verified. Full write access is now available.",
+    "status": {
+      "unknown": "Syncing",
+      "required": "KYC required",
+      "pending": "Pending review",
+      "verified": "Verified"
+    },
+    "softGateBanner": {
+      "title": "Your account is in KYC limited mode",
+      "unknown": "KYC status is still syncing. Write actions are temporarily locked until sync completes.",
+      "required": "Please complete KYC to unlock create/update actions. Read access is still available.",
+      "pending": "Your KYC submission is pending review or sync. Read/export actions remain available for now.",
+      "cta": "Complete KYC"
+    },
+    "fields": {
+      "merchantName": "Merchant name",
+      "contactName": "Contact name",
+      "phone": "Contact phone",
+      "settlementMails": "Settlement email",
+      "businessDoc": "Business registration/legal document",
+      "idFront": "ID front side",
+      "idBack": "ID back side"
+    },
+    "fileHints": {
+      "businessDoc": "Accept JPG/PNG/PDF, up to 10MB.",
+      "idCard": "Accept JPG/PNG, up to 10MB."
+    },
+    "validation": {
+      "requiredFields": "Please fill in all required fields.",
+      "requiredBusinessDoc": "Please upload business registration/legal document.",
+      "requiredIdFront": "Please upload the front side of the ID.",
+      "requiredIdBack": "Please upload the back side of the ID.",
+      "invalidFileType": "Invalid file type.",
+      "fileSizeLimit": "Maximum file size is 10MB."
+    }
+  },
+  "menu": {
+    "statistics": "Reports",
+    "balanceManagement": "Wallet Management",
+    "storeList": "Shop Directory",
+    "merchantList": "Merchant List",
+    "transactionList": "Payment Transactions",
+    "payout": "Payout Operations",
+    "addMoney": "Wallet Adjustment",
+    "topup": "Top up",
+    "role": "Role Management",
+    "setting": "System configuration",
+    "invoiceList": "Invoice List",
+    "requestManagement": "Request Management",
+    "account": {
+      "menu": "Account",
+      "submenu1": "Account List"
+    },
+    "product": {
+      "main": "Product Management",
+      "list": "Product List",
+      "category": "Product Categories"
+    }
+  },
+  "statistics": {
+    "title": "Reports",
+    "filter": {
+      "1": {
+        "title": "Shop name",
+        "placeholder": "Enter shop name"
+      },
+      "2": {
+        "title": "Date"
+      },
+      "3": {
+        "title": "Merchant name",
+        "placeholder": "Enter merchant name"
+      },
+      "4": {
+        "title": "Method",
+        "placeholder": "Select method"
+      }
+    },
+    "card": {
+      "1": "Total revenue",
+      "2": "Revenue today",
+      "3": "Total number of transactions",
+      "4": "Number of transactions today"
+    },
+    "cardShort": {
+      "1": "Total rev",
+      "2": "Today rev",
+      "3": "Total txns",
+      "4": "Today txns"
+    },
+    "group": {
+      "revenue": "Revenue",
+      "transactionCount": "Transaction volume"
+    },
+    "summaryScope": {
+      "total": "Overall",
+      "today": "Today"
+    },
+    "summaryPanel": {
+      "title": "Quick snapshot",
+      "description": "Key metrics are updated based on current filters."
+    },
+    "table": {
+      "1": "Shop name",
+      "2": "Merchant name",
+      "3": "Revenue today",
+      "4": "Number of transactions today",
+      "5": "Total revenue",
+      "6": "Number of transactions today"
+    }
+  },
+  "store": {
+    "title": "Shop Directory",
+    "create": {
+      "title": "Create shop",
+      "button": "Create shop",
+      "success": "Create shop successfully",
+      "form": {
+        "1": {
+          "label": "Shop name",
+          "error": "Please enter shop name!",
+          "placeholder": "Enter shop name"
+        },
+        "2": {
+          "label": "Merchant",
+          "error": "Please enter merchant name!",
+          "placeholder": "Enter merchant name"
+        },
+        "5": {
+          "label": "Shop images",
+          "error1_1": "You can only upload JPG/PNG file!",
+          "error1": "You can only upload JPG/PNG/PDF file!",
+          "error2": "Image must smaller than 10MB!"
+        }
+      }
+    },
+    "filter": {
+      "1": {
+        "title": "Shop name",
+        "placeholder": "Enter shop name"
+      },
+      "2": {
+        "title": "Merchant name",
+        "placeholder": "Enter merchant name"
+      },
+      "4": {
+        "title": "Creation date"
+      },
+      "5": {
+        "title": "Shop ID",
+        "placeholder": "Enter shop ID"
+      },
+      "6": {
+        "title": "Account number",
+        "placeholder": "Enter account number"
+      },
+      "5_1": {
+        "title": "Terminal ID",
+        "placeholder": "Enter terminal id"
+      }
+    },
+    "table": {
+      "1": "Index",
+      "2": "Merchant ID",
+      "3": "Merchant name",
+      "4": "Shop ID",
+      "5": "Shop name",
+      "6": "Shop short name",
+      "7": "Shop QR code",
+      "8": "Account number",
+      "9": "Address",
+      "10": "Hotline",
+      "11": "Category",
+      "12": "Status",
+      "13": "Shop images",
+      "14": "Creation date",
+      "15": "Action",
+      "5_1": "Terminal ID"
+    },
+    "detail": {
+      "title": "Shop details",
+      "success": "Update shop successfully",
+      "form": {
+        "1": {
+          "label": "Shop ID"
+        },
+        "2": {
+          "label": "Terminal ID"
+        },
+        "3": {
+          "label": "Shop name",
+          "placeholder": "Enter shop name"
+        },
+        "4": {
+          "label": "Short name",
+          "placeholder": "Enter short name"
+        },
+        "5": {
+          "label": "QR Code"
+        },
+        "6": {
+          "label": "Account number",
+          "placeholder": "Enter account number"
+        },
+        "8": {
+          "label": "Hotline",
+          "placeholder": "Enter hotline"
+        },
+        "9": {
+          "label": "Category",
+          "placeholder": "Select category"
+        },
+        "10": {
+          "label": "Status"
+        },
+        "11": {
+          "label": "Shop images"
+        }
+      }
+    }
+  },
+  "transaction": {
+    "title": "Payment Transactions",
+    "filter": {
+      "1": {
+        "title": "Shop name",
+        "placeholder": "Enter Shop name"
+      },
+      "2": {
+        "title": "Merchant name",
+        "placeholder": "Enter merchant name"
+      },
+      "3": {
+        "title": "Transaction ID",
+        "placeholder": "Enter transaction ID"
+      },
+      "4": {
+        "title": "Payment status",
+        "placeholder": "Select status"
+      },
+      "5": {
+        "title": "Account number",
+        "placeholder": "Enter account number"
+      },
+      "6": {
+        "title": "Transaction time"
+      },
+      "7": {
+        "title": "Method name",
+        "placeholder": "Select method name"
+      },
+      "8": {
+        "title": "Partner transaction",
+        "placeholder": "Enter partner transaction"
+      },
+      "9": {
+        "title": "Supplier transaction",
+        "placeholder": "Enter supplier transaction"
+      },
+      "10": {
+        "title": "Transfer account number",
+        "placeholder": "Enter transfer account number"
+      },
+      "2_1": {
+        "title": "Supplier",
+        "placeholder": "Select supplier"
+      }
+    },
+    "table": {
+      "0": "Transaction time",
+      "1": "Payment time",
+      "2": "Transaction ID",
+      "3": "Partner transaction",
+      "4": "Bank transaction",
+      "5": "Merchant name",
+      "6": "Amount",
+      "7": "Fee",
+      "8": "Net amount",
+      "9": "Method",
+      "10": "Account number",
+      "11": "Content",
+      "12": "Shop name",
+      "13": "Payment status",
+      "14": "Settlement status",
+      "15": "Supplier",
+      "16": "Action",
+      "3_1": "Supplier transaction",
+      "9_1": "QR Type"
+    },
+    "action": {
+      "button": "Re-IPN",
+      "option1": {
+        "content": "You are re-ipning the transaction ID {{transactionId}}. Do you still want to continue?"
+      }
+    },
+    "export": {
+      "last_month": "Last {{count}} months",
+      "custom": "Custom range",
+      "custom_title": "Select export range"
+    },
+    "detail": {
+      "1": "Transaction time",
+      "2": "Content",
+      "3": "Payment status",
+      "4": "Method name",
+      "title": "Transaction ID:",
+      "noData": "(No data)",
+      "table": {
+        "1": "Target",
+        "2": "Description",
+        "3": "Data",
+        "4": "Created time"
+      }
+    },
+    "createOrder": {
+      "title": "Match order",
+      "success": "Match order successfully!",
+      "single": "Match single transaction",
+      "batch": {
+        "title": "Match via file",
+        "description": "Upload an Excel (.xlsx) file that contains the transactions to reconcile.",
+        "upload": "Upload file",
+        "noFile": "Please select a file before submitting.",
+        "submit": "Submit",
+        "resultTitle": "Batch match results",
+        "successList": "Matched successfully",
+        "failedList": "Matched with errors",
+        "fileTooLarge": "File size exceeds {maxSize}. Please choose a smaller file."
+      },
+      "form": {
+        "1": {
+          "label": "Terminal ID",
+          "placeholder": "Enter terminal id",
+          "error": "Please enter terminal id!"
+        },
+        "2": {
+          "label": "Account number",
+          "placeholder": "Enter account number",
+          "error": "Please enter account number!"
+        },
+        "3": {
+          "label": "Bank transaction",
+          "placeholder": "Enter bank transaction",
+          "error": "Please enter bank transaction!"
+        },
+        "4": {
+          "label": "Content",
+          "placeholder": "Enter content",
+          "error": "Please enter content!"
+        },
+        "5": {
+          "label": "Amount",
+          "placeholder": "Enter amount",
+          "error": "Please enter amount!"
+        },
+        "6": {
+          "label": "Pay time",
+          "placeholder": "Select pay time",
+          "error": "Please select pay time!"
+        },
+        "7": {
+          "label": "Account number of sender",
+          "placeholder": "Enter account number",
+          "error": "Please enter account number!"
+        },
+        "8": {
+          "label": "Bank's sender",
+          "placeholder": "Select bank's sender",
+          "error": "Please select bank sender"
+        },
+        "9": {
+          "label": "Account name",
+          "placeholder": "Enter account name",
+          "error": "Please enter account name!"
+        },
+        "11": {
+          "label": "Reference label",
+          "placeholder": "Enter reference label",
+          "error": "Please enter reference label!"
+        }
+      }
+    },
+    "refundOrder": {
+      "title": "Refund order",
+      "success": "Refund order successfully",
+      "form": {
+        "1": {
+          "label": "Amount",
+          "placeholder": "Enter amount",
+          "error": "Please enter amount!"
+        },
+        "2": {
+          "label": "Transaction ID",
+          "placeholder": "Enter transaction ID",
+          "error": "Please enter transaction ID!"
+        },
+        "3": {
+          "label": "Reason",
+          "placeholder": "Enter reason",
+          "error": "Please enter reason!"
+        },
+        "4": {
+          "label": "Bank transaction",
+          "placeholder": "Enter bank transaction",
+          "error": "Please enter bank transaction!"
+        }
+      }
+    }
+  },
+  "payout": {
+    "title": "Payout Operations",
+    "filter": {
+      "1": {
+        "title": "Merchant name",
+        "placeholder": "Enter merchant name"
+      },
+      "2": {
+        "title": "Transaction ID",
+        "placeholder": "Enter transaction ID"
+      },
+      "3": {
+        "title": "Partner transaction",
+        "placeholder": "Enter partner transaction"
+      },
+      "4": {
+        "title": "Account number",
+        "placeholder": "Enter account number"
+      },
+      "5": {
+        "title": "Status",
+        "placeholder": "Select status"
+      },
+      "6": {
+        "title": "Transaction time"
+      },
+      "1_1": {
+        "title": "Supplier",
+        "placeholder": "Select supplier"
+      },
+      "3_1": {
+        "title": "Bank transaction",
+        "placeholder": "Enter bank transaction"
+      },
+      "7": {
+        "title": "Transfer account number",
+        "placeholder": "Enter transfer account number"
+      }
+    },
+    "card": {
+      "1": "Total amount payout",
+      "2": "Total number of transactions payout"
+    },
+    "cardShort": {
+      "1": "Total amount",
+      "2": "Transactions"
+    },
+    "table": {
+      "1": "Transaction time",
+      "2": "Merchant name",
+      "3": "Merchant ID",
+      "4": "Transaction ID",
+      "5": "Partner transaction",
+      "6": "Transferred amount",
+      "7": "Fee",
+      "8": "Actual disbursement",
+      "9": "Content",
+      "10": "Account number",
+      "11": "Account name",
+      "12": "Bank name",
+      "13": "Supplier name",
+      "14": "Bank transaction",
+      "15": "Bank error code",
+      "16": "Bank error description",
+      "17": "Approved at",
+      "18": "Finished at",
+      "19": "Status",
+      "20": "Action"
+    },
+    "detail": {
+      "1": "Transaction time",
+      "2": "Status",
+      "title": "Transaction ID:",
+      "table": {
+        "1": "Target",
+        "2": "Description",
+        "3": "Data",
+        "4": "Created time"
+      }
+    },
+    "action": {
+      "button": "Update",
+      "button2": "Detail",
+      "button3": "Re-IPN",
+      "modal": {
+        "1": "Update transaction status",
+        "2": "Transaction ID",
+        "3": "Status",
+        "4": "Select status",
+        "5": "Bank transaction",
+        "6": "Enter bank transaction",
+        "error1": "Please select status!",
+        "error2": "Please enter bank transaction!"
+      },
+      "option1": {
+        "content": "You are re-ipning the transaction ID {{transactionId}}. Do you still want to continue?"
+      }
+    },
+    "transfer": {
+      "button": "Create",
+      "title": "Create transfer order",
+      "success": "Transfer order created successfully",
+      "form": {
+        "1": {
+          "label": "Merchant",
+          "placeholder": "The default is System",
+          "placeholder_1": "Select merchant",
+          "error": "Please enter merchant name!"
+        },
+        "2": {
+          "label": "Amount",
+          "placeholder": "Enter amount",
+          "extra": "Balance: {{money}}",
+          "error": "Please enter amount!",
+          "error2": "Wallet balance is insufficient!"
+        },
+        "3": {
+          "label": "Bank name",
+          "placeholder": "Select bank name",
+          "error": "Please select bank name!"
+        },
+        "4": {
+          "label": "Account number",
+          "placeholder": "Enter account number",
+          "error": "Please enter account number!"
+        },
+        "5": {
+          "label": "Account name",
+          "placeholder": "Enter account name",
+          "error": "Please enter account name!"
+        },
+        "6": {
+          "label": "Content",
+          "placeholder": "Enter content",
+          "error": "Please enter content!"
+        },
+        "1_1": {
+          "label": "Supplier",
+          "placeholder": "Select supplier",
+          "error": "Please select supplier!"
+        },
+        "1_2": {
+          "label": "API Keys",
+          "placeholder": "Select api keys",
+          "error": "Please select api keys!"
+        }
+      },
+      "single": "Single Transfer",
+      "batch": {
+        "title": "Batch Transfer",
+        "success": "Transfer successful!",
+        "description": "Upload an Excel (.xlsx) or CSV (.csv) file with the transaction list.",
+        "upload": "Upload File",
+        "noFile": "Please select a file before submitting.",
+        "submit": "Submit",
+        "fileTooLarge": "The file size exceeds {maxSize}. Please select a smaller file."
+      }
+    }
+  },
+  "account": {
+    "create": {
+      "title": "Create account",
+      "form": {
+        "1": {
+          "label": "Fullname",
+          "placeholder": "Enter fullname",
+          "error1": "Please enter fullname!",
+          "error2": "The length exceeds the specified character limit!"
+        },
+        "2": {
+          "label": "Username",
+          "placeholder": "Enter username",
+          "error": "Please enter username!"
+        },
+        "3": {
+          "label": "Role",
+          "placeholder": "Select role"
+        },
+        "4": {
+          "label": "Active account"
+        },
+        "5": {
+          "label": "Merchant",
+          "placeholder": "Select merchant"
+        },
+        "6": {
+          "label": "Password",
+          "placeholder": "Enter password",
+          "error": "Please enter password!"
+        },
+        "7": {
+          "label": "Re-enter password",
+          "placeholder": "Re-enter password",
+          "error": "Please enter a value that matches the entered password!"
+        }
+      }
+    },
+    "title": "Account Managament",
+    "isDelete": "Do you want to delete this account?",
+    "table": {
+      "1": "Username",
+      "2": "Merchant name",
+      "3": "Role",
+      "4": "Status",
+      "5": "Action"
+    },
+    "update": {
+      "title": "Update account",
+      "tab1": {
+        "title": "Information",
+        "form": {
+          "1": {
+            "label": "Fullname",
+            "placeholder": "Enter fullname",
+            "error1": "Please enter fullname!",
+            "error2": "The length exceeds the specified character limit!"
+          },
+          "2": {
+            "label": "Username",
+            "error": "Please enter username!"
+          },
+          "3": {
+            "label": "Role",
+            "placeholder": "Select role"
+          },
+          "4": {
+            "label": "Active account"
+          },
+          "5": {
+            "label": "Merchant"
+          },
+          "6": {
+            "label": "Password",
+            "placeholder": "Enter password"
+          },
+          "7": {
+            "label": "Re-enter password",
+            "placeholder": "Re-enter password",
+            "error": "Please enter a value that matches the entered password!"
+          },
+          "success": "Account updated successfully"
+        }
+      },
+      "tab2": {
+        "title": "Role"
+      }
+    }
+  },
+  "merchant": {
+    "title": "Merchant List",
+    "create": {
+      "title": "Create Merchant",
+      "button": "Create Merchant",
+      "success": "Create merchant successfully",
+      "form": {
+        "1": {
+          "label": "Merchant name",
+          "error": "Please enter merchant name!",
+          "placeholder": "Enter merchant name"
+        },
+        "2": {
+          "label": "Representative name",
+          "error": "Please enter representative name!",
+          "placeholder": "Enter representative name"
+        },
+        "3": {
+          "label": "Representative phone",
+          "error": "Please enter representative phone!",
+          "error2": "Invalid phone number!",
+          "placeholder": "Enter representative phone"
+        },
+        "4": {
+          "label": "Referral code (if any)",
+          "placeholder": "Enter referral code"
+        }
+      }
+    },
+    "filter": {
+      "1": {
+        "title": "Merchant name",
+        "placeholder": "Enter merchant name"
+      },
+      "2": {
+        "title": "Merchant ID",
+        "placeholder": "Enter merchant ID"
+      },
+      "3": {
+        "title": "Staff",
+        "placeholder": "Select staff"
+      },
+      "4": {
+        "title": "Contact number",
+        "placeholder": "Enter contact number"
+      },
+      "5": {
+        "title": "Status",
+        "placeholder": "Select status"
+      },
+      "6": {
+        "title": "Registration date"
+      }
+    },
+    "table": {
+      "1": "Registration date",
+      "2": "Merchant ID",
+      "3": "Merchant name",
+      "4": "Contact name",
+      "5": "Contact phone",
+      "6": "Status",
+      "7": "Staff",
+      "8": "Action"
+    },
+    "detail": {
+      "title": "Merchant details",
+      "tab1": {
+        "title": "Information",
+        "form": {
+          "1": {
+            "label": "Merchant name",
+            "placeholder": "Enter merchant name"
+          },
+          "2": {
+            "label": "Contact name",
+            "placeholder": "Enter contact name"
+          },
+          "3": {
+            "label": "Contact phone",
+            "placeholder": "Enter contact phone"
+          },
+          "4": {
+            "label": "Email",
+            "placeholder": "Enter email"
+          },
+          "6": {
+            "label": "Referral code",
+            "placeholder": "Enter referral code"
+          },
+          "7": {
+            "label": "Avatar (logo)"
+          },
+          "8": {
+            "label": "Type of business"
+          }
+        }
+      },
+      "tab2": {
+        "title": "Identification",
+        "form": {
+          "1": {
+            "label": "Tax code",
+            "placeholder": "Nhập tax code"
+          },
+          "2": {
+            "label": "Business License"
+          },
+          "3": {
+            "label": "Representative",
+            "placeholder": "Enter representative"
+          },
+          "4": {
+            "label": "Position",
+            "placeholder": "Enter position"
+          },
+          "5": {
+            "label": "Two-sided image of the ID card of the representative",
+            "label1": "Front side",
+            "label2": "Back side"
+          }
+        }
+      },
+      "tab3": {
+        "title": "Contract",
+        "form": {
+          "1": {
+            "label": "Contract file"
+          },
+          "2": {
+            "label": "Confirm merchant activation"
+          },
+          "3": {
+            "label": "Confirm merchant is not eligible to register"
+          }
+        }
+      },
+      "tab4": {
+        "title": "Fee",
+        "table": {
+          "payment": {
+            "1": "Paycode",
+            "2": {
+              "title": "QR Type",
+              "placeholder": "Choose QR type"
+            },
+            "3": "Name",
+            "4": {
+              "title": "Supplier",
+              "placeholder": "Choose supplier"
+            },
+            "5": "Fixed fee",
+            "6": "Percent fee",
+            "7": "Commission fee",
+            "title": "Payment Fee",
+            "2_1": {
+              "title": "Amount",
+              "placeholder": "Enter amount"
+            }
+          },
+          "payout": {
+            "1": {
+              "title": "Supplier"
+            },
+            "2": "Fixed fee",
+            "3": "Percent fee",
+            "title": "Payout Fee"
+          }
+        }
+      },
+      "tab5": {
+        "title": "Settlement day",
+        "form": {
+          "1": {
+            "label": "Day to settlement",
+            "note": "If = 0 then it's immediate transfer",
+            "placeholder": "Enter number of day",
+            "suffix": " days",
+            "tooltip": "Day to settlement (T+? days)"
+          },
+          "2": {
+            "label": "Hours to settlement",
+            "placeholder": "Enter number of hours",
+            "suffix": " hours",
+            "tooltip": "Hours to settlement (0h-23h)"
+          },
+          "3": {
+            "label": "Hours to settlement transfer",
+            "placeholder": "Enter number of hours",
+            "suffix": " hours",
+            "tooltip": "Hours to settlement transfer (0h-23h)"
+          }
+        }
+      },
+      "tab6": {
+        "form": {
+          "1": {
+            "label": "Merchant Public Key",
+            "placeholder": "Enter merchant public key"
+          },
+          "2": {
+            "label": "Payin Callback URL",
+            "placeholder": "Enter payin callback URL"
+          },
+          "3": {
+            "label": "Payout Callback URL",
+            "placeholder": "Enter payout callback URL"
+          }
+        }
+      }
+    }
+  },
+  "invoice": {
+    "list": {
+      "title": "Expense Proposals"
+    },
+    "type": {
+      "INVOICE": "Invoice",
+      "ADVANCE_REQUEST": "Advance Request",
+      "ADVANCE_PAYMENT": "Advance Payment"
+    },
+    "status": {
+      "title": "Status",
+      "unknown": "Unknown",
+      "requested": "Requested",
+      "processed": "Processed",
+      "rejected": "Rejected"
+    },
+    "filter": {
+      "type": "Invoice Type",
+      "type_placeholder": "Select invoice type",
+      "id": "Invoice ID",
+      "id_placeholder": "Enter invoice ID",
+      "partner": "Partner",
+      "partner_placeholder": "Select partner",
+      "status": "Status",
+      "status_placeholder": "Select status",
+      "date": "Created Date"
+    },
+    "detail": {
+      "title": "Invoice Detail #{{id}}",
+      "not_found": "Invoice not found",
+      "history": "Operation History",
+      "history_description": "Description",
+      "history_state": "State",
+      "history_by": "User",
+      "history_time": "Time",
+      "history_data": "Data"
+    },
+    "create": {
+      "title": "Create Invoice",
+      "submit": "Create Invoice",
+      "success": "Create Invoice successfully"
+    },
+    "update": {
+      "title": "Update Invoice #{{id}}",
+      "not_found": "Invoice not found",
+      "success": "Invoice updated successfully"
+    },
+    "form": {
+      "type": "Invoice Type",
+      "type_placeholder": "Select invoice type",
+      "partner": "Partner",
+      "partner_placeholder": "Select partner",
+      "description": "Description",
+      "description_placeholder": "Enter description",
+      "amount": "Amount",
+      "amount_placeholder": "Enter amount",
+      "status": "Status",
+      "status_placeholder": "Select status",
+      "reason": "Reason",
+      "reason_placeholder": "Enter reason",
+      "rejectReason": "Reject Reason",
+      "rejectReasonPlaceholder": "Enter reject reason",
+      "supplier": "Supplier",
+      "supplier_placeholder": "Select supplier",
+      "api_key": "API Key",
+      "api_key_placeholder": "Select API key",
+      "attachments": "Attachments",
+      "invoice_info": "Invoice Information",
+      "beneficiary_info": "Beneficiary Information",
+      "account_name": "Account Name",
+      "account_name_placeholder": "Enter account name",
+      "account_number": "Account Number",
+      "account_number_placeholder": "Enter account number",
+      "bank_name": "Bank",
+      "bank_name_placeholder": "Select bank",
+      "transaction_info": "Transaction Information",
+      "bank_transaction": "Bank Transaction ID",
+      "reject_reason": "Rejection Reason"
+    },
+    "validation": {
+      "type_required": "Invoice type is required",
+      "partner_required": "Partner is required",
+      "description_required": "Description is required",
+      "amount_required": "Amount is required",
+      "status_required": "Status is required",
+      "account_name_required": "Account name is required",
+      "account_number_required": "Account number is required",
+      "bank_name_required": "Bank name is required",
+      "rejectReasonRequired": "Reject reason is required",
+      "bankTransactionRequired": "Bank transaction is required",
+      "supplier_required": "Supplier is required",
+      "api_key_required": "API key is required"
+    },
+    "column": {
+      "id": "ID",
+      "type": "Type",
+      "bankTransaction": "Bank Transaction",
+      "partner": "Partner",
+      "creator": "Creator",
+      "amount": "Amount",
+      "description": "Description",
+      "status": "Status",
+      "createdAt": "Created Date",
+      "action": "Action"
+    },
+    "detection": {
+      "failed": "Failed to detect bank account information. Please verify and enter manually.",
+      "error": "Error detecting bank account information. Please try again.",
+      "no_bank_selected": "Please select a bank first.",
+      "no_account_number": "Please enter an account number first."
+    },
+    "action": {
+      "update": "Update",
+      "reject": "Reject",
+      "complete": "Approve",
+      "refund": "Refund",
+      "preview": "Preview",
+      "download": "Download"
+    },
+    "modal": {
+      "confirm": "Confirm",
+      "cancel": "Cancel",
+      "rejectTitle": "Reject Invoice #{{id}}",
+      "completeTitle": "Approve Invoice #{{id}}",
+      "printPreview": "Preview Invoice #{{id}}"
+    }
+  },
+  "balance": {
+    "title": "Wallet Management",
+    "filter": {
+      "title": "Merchant",
+      "placeholder": "Select merchant"
+    },
+    "balance": "Balance",
+    "reload": "Reload",
+    "reloadAria": "Reload wallet balance",
+    "change": {
+      "title": "Wallet Adjustment",
+      "succes": "Balance updated successfully",
+      "form": {
+        "1": {
+          "label": "Action",
+          "placeholder": "(Add or Subtract)",
+          "error": "Please choose action!",
+          "add": "Add (+)",
+          "subtract": "Subtract (-)"
+        },
+        "2": {
+          "label": "Merchant",
+          "placeholder": "Choose merchant",
+          "error": "Please choose merchant!"
+        },
+        "3": {
+          "label": "Amount",
+          "placeholder": "Enter amount",
+          "error": "Please enter amount!"
+        },
+        "4": {
+          "label": "Description",
+          "placeholder": "Enter description",
+          "error": "Please enter description!"
+        }
+      }
+    },
+    "history": {
+      "title": "Transaction history",
+      "filter": {
+        "1": {
+          "title": "Transaction ID",
+          "placeholder": "Enter transaction ID"
+        },
+        "2": {
+          "title": "Transaction type",
+          "placeholder": "Select transaction type"
+        },
+        "3": {
+          "title": "Transaction time"
+        }
+      },
+      "table": {
+        "1": "Time",
+        "2": "Transaction ID",
+        "3": "Transaction type",
+        "4": "Amount",
+        "5": "Balance",
+        "6": "Description"
+      }
+    }
+  },
+  "topup": {
+    "title": "Topup",
+    "succes": "Topup successfully",
+    "form": {
+      "1": {
+        "label": "FT Code",
+        "placeholder": "FT Code",
+        "error": "Please enter FT Code!"
+      },
+      "2": {
+        "label": "Merchant",
+        "placeholder": "Choose merchant",
+        "error": "Please choose merchant!"
+      },
+      "3": {
+        "label": "Amount",
+        "placeholder": "Enter amount",
+        "error": "Please enter amount!"
+      },
+      "4": {
+        "label": "Description",
+        "placeholder": "Enter description",
+        "error": "Please enter description!"
+      }
+    }
+  },
+  "role": {
+    "title": "Role Management",
+    "success": "Role updated successfully",
+    "isDelete": "Do you want to delete this role?",
+    "create": {
+      "title": "Create role",
+      "success": "Role created successfully",
+      "form": {
+        "1": {
+          "label": "Role name",
+          "placeholder": "Enter role name",
+          "error": "Please enter role name!"
+        },
+        "2": {
+          "error": "Please choose scope!"
+        },
+        "check_all": "Check all"
+      }
+    },
+    "delete": {
+      "success": "Role deleted successfully"
+    },
+    "update": {
+      "title": "Update role"
+    },
+    "table": {
+      "1": "ID",
+      "2": "Name",
+      "3": "Number of scopes",
+      "4": "Action"
+    }
+  },
+  "setting": {
+    "title": "Advanced Settings",
+    "table": {
+      "1": "ID",
+      "2": "Key",
+      "3": "Value",
+      "4": "Description"
+    },
+    "filter": {
+      "1": {
+        "title": "Key",
+        "placeholder": "Enter key to search"
+      }
+    },
+    "update": {
+      "title": "Update Setting #{{id}}",
+      "form": {
+        "1": {
+          "label": "Value"
+        },
+        "2": {
+          "label": "Description",
+          "placeholder": "Enter description"
+        }
+      }
+    }
+  },
+  "statement": {
+    "title": "Statement List",
+    "filter": {
+      "1": {
+        "title": "Supplier",
+        "placeholder": "Select supplier",
+        "error": "Please select supplier!"
+      },
+      "2": {
+        "title": "Transaction time",
+        "error": "Please enter time!"
+      },
+      "3": {
+        "placeholder": "Select api keys",
+        "error": "Please select api keys!"
+      }
+    },
+    "table": {
+      "1": "Paid at",
+      "2": "Type",
+      "3": "Amount",
+      "4": "FT Code",
+      "5": "Description",
+      "6": "Bank name",
+      "7": "Account number",
+      "8": "Account name"
+    }
+  },
+  "product": {
+    "list": {
+      "title": "Product Management",
+      "table": {
+        "visibility": "Visibility"
+      },
+      "viewDetail": "View Details",
+      "edit": "Edit",
+      "delete": "Delete",
+      "deleteConfirm": "Confirm Product Deletion",
+      "deleteContent": "Are you sure you want to delete this product?",
+      "visibility": "Toggle product visibility status"
+    },
+    "filter": {
+      "productId": "Product ID",
+      "enterProductId": "Enter product ID",
+      "category": "Category",
+      "selectCategory": "Select category",
+      "keyword": "Keyword",
+      "searchPlaceholder": "Search by product name",
+      "status": "Status",
+      "selectStatus": "Select status"
+    },
+    "fields": {
+      "id": "ID",
+      "name": "Product Name",
+      "category": "Category",
+      "description": "Description",
+      "price": "Price",
+      "status": "Status",
+      "images": "Product Images"
+    },
+    "action": {
+      "create": "Create New Product"
+    },
+    "create": {
+      "title": "Create New Product",
+      "logging": "Creating product with data:",
+      "error": "An error occurred while creating the product. Please try again.",
+      "button": "Create Product",
+      "form": {
+        "name": "Product Name",
+        "namePlaceholder": "Enter product name",
+        "nameRequired": "Please enter product name",
+        "category": "Product Category",
+        "categoryPlaceholder": "Select category",
+        "categoryRequired": "Please select a product category",
+        "description": "Product Description",
+        "descriptionPlaceholder": "Enter product description",
+        "descriptionRequired": "Please enter product description",
+        "images": "Product Images",
+        "imagesRequired": "Please upload at least one image",
+        "price": "Price",
+        "pricePlaceholder": "Enter price",
+        "priceRequired": "Please enter price",
+        "status": "Product Status",
+        "statusRequired": "Please select product status"
+      },
+      "success": "Product created successfully",
+      "failed": "Failed to create product"
+    },
+    "detail": {
+      "title": "Product Details",
+      "editButton": "Edit"
+    },
+    "error": {
+      "fetchFailed": "Failed to fetch products",
+      "createFailed": "Failed to create product",
+      "updateFailed": "Failed to update product",
+      "deleteFailed": "Failed to delete product",
+      "toggleStatusFailed": "Failed to toggle product status",
+      "toggleVisibilityFailed": "Failed to toggle product visibility",
+      "notFound": "Product not found"
+    },
+    "delete": {
+      "success": "Product deleted successfully",
+      "failed": "Failed to delete product"
+    },
+    "update": {
+      "title": "Update Product",
+      "logging": "Updating product with data:",
+      "error": "An error occurred while updating the product. Please try again.",
+      "button": "Update Product",
+      "form": {
+        "name": "Product Name",
+        "namePlaceholder": "Enter product name",
+        "nameRequired": "Please enter product name",
+        "category": "Product Category",
+        "categoryPlaceholder": "Select category",
+        "categoryRequired": "Please select a product category",
+        "description": "Product Description",
+        "descriptionPlaceholder": "Enter product description",
+        "descriptionRequired": "Please enter product description",
+        "images": "Product Images",
+        "price": "Price",
+        "pricePlaceholder": "Enter price",
+        "priceRequired": "Please enter price",
+        "status": "Product Status",
+        "statusRequired": "Please select product status"
+      },
+      "success": "Product updated successfully",
+      "failed": "Failed to update product"
+    },
+    "status": {
+      "inStock": "In Stock",
+      "outOfStock": "Out of Stock"
+    }
+  },
+  "category": {
+    "error": {
+      "invalidId": "Invalid category ID",
+      "fetchFailed": "Failed to fetch categories",
+      "createFailed": "Failed to create category",
+      "updateFailed": "Failed to update category",
+      "deleteFailed": "Failed to delete category",
+      "toggleStatusFailed": "Failed to toggle category status",
+      "notFound": "Category not found"
+    },
+    "list": {
+      "title": "Category Management",
+      "table": {
+        "visibility": "Visibility"
+      },
+      "viewDetail": "View Details",
+      "edit": "Edit",
+      "delete": "Delete",
+      "deleteConfirm": "Confirm Category Deletion",
+      "deleteContent": "Are you sure you want to delete this category?",
+      "visibility": "Toggle category visibility status"
+    },
+    "filter": {
+      "categoryId": "Category ID",
+      "enterCategoryId": "Enter category ID",
+      "keyword": "Keyword",
+      "searchPlaceholder": "Search by category name"
+    },
+    "detail": {
+      "title": "Category Details"
+    },
+    "fields": {
+      "id": "ID",
+      "name": "Category Name",
+      "description": "Description",
+      "createdAt": "Created At",
+      "parentCategory": "Parent Category",
+      "subCategories": "Sub Categories",
+      "images": "Category Images"
+    },
+    "action": {
+      "create": "Create New Category"
+    },
+    "create": {
+      "title": "Create New Category",
+      "button": "Create Category",
+      "success": "Category created successfully",
+      "failed": "Failed to create category",
+      "form": {
+        "name": "Category Name",
+        "namePlaceholder": "Enter category name",
+        "nameRequired": "Please enter category name",
+        "parent": "Parent Category",
+        "parentPlaceholder": "Select parent category (optional)",
+        "description": "Category Description",
+        "descriptionPlaceholder": "Enter category description (optional)",
+        "images": "Category Images"
+      }
+    },
+    "update": {
+      "title": "Update Category",
+      "button": "Update Category",
+      "success": "Category updated successfully",
+      "failed": "Failed to update category",
+      "invalidId": "Invalid category ID",
+      "form": {
+        "name": "Category Name",
+        "namePlaceholder": "Enter category name",
+        "nameRequired": "Please enter category name",
+        "parent": "Parent Category",
+        "parentPlaceholder": "Select parent category (optional)",
+        "images": "Category Images"
+      }
+    }
+  },
+  "requestManagement": {
+    "title": "Request Management",
+    "createNew": "Create New Request",
+    "editRequest": "Edit Request",
+    "table": {
+      "ticketId": "Ticket ID",
+      "createdAt": "Created At",
+      "processedAt": "Processed At",
+      "partnerTransaction": "Partner Transaction ID",
+      "transactionId": "Transaction ID",
+      "service": "Transaction Type",
+      "merchantId": "Partner",
+      "requestContent": "Request Content",
+      "reason": "Processing Reason",
+      "createdBy": "Requester",
+      "processedBy": "Processor",
+      "processingContent": "Processing Content",
+      "state": "Status",
+      "actions": "Actions"
+    },
+    "filter": {
+      "ticketId": "Ticket ID",
+      "ticketIdPlaceholder": "Enter ticket ID",
+      "partnerTransaction": "Search",
+      "partnerTransactionPlaceholder": "Enter Partner transaction ID / Transaction ID",
+      "state": "Status",
+      "statePlaceholder": "Select status",
+      "service": "Transaction Type",
+      "servicePlaceholder": "Select transaction type",
+      "merchant": "Partner",
+      "merchantPlaceholder": "Select partner",
+      "createdAt": "Created At",
+      "processedAt": "Processed At"
+    },
+    "form": {
+      "ticketId": "Ticket ID",
+      "partnerTransaction": "Partner Transaction ID",
+      "partnerTransactionPlaceholder": "Enter partner transaction ID",
+      "partnerTransactionRequired": "Please enter partner transaction ID",
+      "service": "Transaction Type",
+      "servicePlaceholder": "Select transaction type",
+      "serviceRequired": "Please select transaction type",
+      "merchant": "Partner",
+      "merchantPlaceholder": "Select partner",
+      "merchantRequired": "Please select partner",
+      "transactionId": "System Transaction ID",
+      "transactionIdPlaceholder": "Enter system transaction ID",
+      "transactionIdRequired": "Please enter system transaction ID",
+      "requestContent": "Request Content",
+      "requestContentPlaceholder": "Enter request content",
+      "requestContentRequired": "Please enter request content",
+      "reason": "Processing Reason",
+      "reasonPlaceholder": "Enter processing reason",
+      "reasonRequired": "Please enter processing reason",
+      "processingContent": "Processing Content",
+      "processingContentPlaceholder": "Enter processing content (for technical team)",
+      "createdBy": "Created By",
+      "processedBy": "Processed By"
+    },
+    "service": {
+      "payment": "Payment",
+      "payout": "Payout"
+    },
+    "state": {
+      "pending": "Pending",
+      "processed": "Processed"
+    },
+    "action": {
+      "update": "Update",
+      "delete": "Delete",
+      "process": "Process"
+    },
+    "modal": {
+      "delete": {
+        "title": "Confirm Delete",
+        "content": "Are you sure you want to delete request {{ticketId}}?",
+        "warning": "This action cannot be undone."
+      },
+      "process": {
+        "title": "Process Request",
+        "confirm": "Process",
+        "ticketInfo": "Request Information"
+      }
+    },
+    "message": {
+      "deleteSuccess": "Request deleted successfully",
+      "deleteError": "Failed to delete request",
+      "processSuccess": "Request processed successfully",
+      "processError": "Failed to process request",
+      "processingContentRequired": "Please enter processing content",
+      "fetchError": "An error occurred while loading the request list",
+      "createSuccess": "Request created successfully",
+      "createError": "An error occurred while creating the request",
+      "updateSuccess": "Request updated successfully",
+      "updateError": "An error occurred while updating the request",
+      "getByIdError": "An error occurred while loading request information"
+    }
+  }
+}

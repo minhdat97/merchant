@@ -1,0 +1,1594 @@
+{
+  "location": {
+    "label": "Địa chỉ",
+    "error": "Vui lòng chọn thành phố!",
+    "error1": "Vui lòng chọn quận/huyện!",
+    "error2": "Vui lòng chọn phường/xã!",
+    "error3": "Vui lòng nhập địa chỉ!",
+    "placeholder": "Chọn thành phố",
+    "placeholder1": "Chọn quận/huyện",
+    "placeholder2": "Chọn phường/xã",
+    "placeholder3": "Nhập địa chỉ"
+  },
+  "common": {
+    "noData": "Không có dữ liệu",
+    "detail": "Chi tiết",
+    "actions": "Thao tác",
+    "deleteLabel": "Xóa",
+    "cancel": "Hủy",
+    "reload": "Tải lại trang",
+    "somethingWrong": "Có lỗi xảy ra",
+    "error": {
+      "unknown": "Lỗi không xác định",
+      "general": "Đã xảy ra lỗi không mong muốn",
+      "server": "Đã có lỗi từ máy chủ hệ thống.",
+      "timeout": "Kết nối đến máy chủ đang mất quá nhiều thời gian, vui lòng kiểm tra kết nối và thử lại sau. Xin cảm ơn!"
+    },
+    "preview": "Xem trước",
+    "upload": "Tải lên",
+    "uploadFile": {
+      "jpgPngOnly": "Chỉ cho phép tải lên file JPG/PNG!",
+      "sizeLimitError": "Kích thước ảnh phải nhỏ hơn 5MB!",
+      "noValidFiles": "Không có file hình ảnh hợp lệ để upload"
+    },
+    "qr": {
+      "static": "Tĩnh",
+      "dynamic": "Động"
+    },
+    "type": {
+      "PAYOUT": "Chi hộ",
+      "PAYIN": "Thu hộ",
+      "SETTLEMENT": "Đối soát",
+      "STAFF": "Hệ thống",
+      "ACTIVE": "Hoạt động",
+      "INACTIVE": "Ngưng hoạt động",
+      "REFUND": "Hoàn tiền",
+      "TOP_UP": "Nạp tiền"
+    },
+    "method": {
+      "VIETQR": "Quét Mã QR",
+      "DOMESTIC_CARD": "Thẻ ATM",
+      "INTERNATIONAL_CARD": "Thẻ quốc tế",
+      "MOMO": "Ví điện tử Momo",
+      "ZALO": "Ví điện tử ZaloPay",
+      "MOCA": "Ví điện tử Moca",
+      "SHPP": "Ví điện tử ShopeePay",
+      "VTTP": "Ví điện tử ViettelPay"
+    },
+    "role": {
+      "business": {
+        "1": "Cá nhân",
+        "2": "Hộ kinh doanh",
+        "3": "Doanh nghiệp"
+      },
+      "settlement": {
+        "PENDING": "Chờ thanh toán",
+        "PAID": "Hoàn thành",
+        "WAITING": "Chờ đối soát"
+      },
+      "payout": {
+        "PENDING": "Chờ duyệt",
+        "SUCCEEDED": "Hoàn tất",
+        "PROCESSING": "Đang xử lý",
+        "FAILED": "Thất bại",
+        "APPROVED": "Đã duyệt"
+      },
+      "payment": {
+        "PENDING": "Chờ thanh toán",
+        "SUCCEEDED": "Thành công",
+        "CANCELED": "Đã hủy",
+        "REFUNDED": "Đã hoàn",
+        "FAILED": "Thất bại",
+        "EXPIRED": "Hết hạn"
+      }
+    },
+    "filter": {
+      "search": "Tìm kiếm",
+      "clear": "Xóa"
+    },
+    "export": "Xuất file",
+    "export_error": "Có lỗi xuất file",
+    "update": "Cập nhật",
+    "confirm": "Xác nhận",
+    "yes": "Có",
+    "no": "Không",
+    "create": "Tạo",
+    "save": "Lưu lại",
+    "send": "Gửi"
+  },
+  "header": {
+    "dropdown": {
+      "1": "Đổi mật khẩu",
+      "2": "Đăng xuất"
+    }
+  },
+  "changePassword": {
+    "title": "Đổi mật khẩu",
+    "form": {
+      "1": "Mật khẩu cũ",
+      "2": "Mật khẩu mới",
+      "3": "Nhập lại mật khẩu mới"
+    },
+    "error": "Vui lòng nhập mật khẩu!",
+    "button": "Đổi mật khẩu"
+  },
+  "signin": {
+    "title": "Đăng nhập",
+    "username": {
+      "title": "Tên đăng nhập",
+      "placeholder": "Nhập tên đăng nhập của bạn"
+    },
+    "password": {
+      "title": "Mật khẩu"
+    },
+    "button": "Đăng nhập"
+  },
+  "accountInfo": {
+    "title": "Thông tin doanh nghiệp",
+    "nav": {
+      "title": "Điều hướng tài khoản",
+      "helper": "Chọn khu vực thao tác. Nếu KYC chưa xác minh, các thao tác ghi sẽ bị giới hạn.",
+      "kyc": "KYC onboarding",
+      "profile": "Thông tin merchant",
+      "password": "Đổi mật khẩu",
+      "integration": "Integration key"
+    }
+  },
+  "accountKyc": {
+    "title": "Onboarding định danh merchant",
+    "description": "Hoàn tất KYC để mở toàn bộ thao tác ghi dữ liệu trong hệ thống merchant.",
+    "submit": "Gửi thông tin KYC",
+    "submitting": "Đang gửi KYC...",
+    "submitSuccess": "Gửi thông tin KYC thành công. Hệ thống đang đồng bộ trạng thái.",
+    "verifiedNote": "KYC đã xác minh. Bạn có thể thao tác đầy đủ các tính năng nghiệp vụ.",
+    "status": {
+      "unknown": "Đang đồng bộ",
+      "required": "Yêu cầu định danh",
+      "pending": "Đang chờ duyệt",
+      "verified": "Đã xác minh"
+    },
+    "softGateBanner": {
+      "title": "Tài khoản đang ở chế độ giới hạn KYC",
+      "unknown": "Hệ thống đang đồng bộ trạng thái KYC. Trong lúc này các thao tác ghi tạm thời bị khóa.",
+      "required": "Bạn cần hoàn tất KYC để mở các thao tác tạo/cập nhật. Hiện tại bạn vẫn xem dữ liệu bình thường.",
+      "pending": "Hồ sơ KYC đang chờ duyệt hoặc đồng bộ. Tạm thời chỉ cho phép thao tác đọc/xuất dữ liệu.",
+      "cta": "Hoàn tất KYC"
+    },
+    "fields": {
+      "merchantName": "Tên công ty",
+      "contactName": "Người liên hệ",
+      "phone": "Số điện thoại liên hệ",
+      "settlementMails": "Email nhận đối soát",
+      "businessDoc": "Tài liệu pháp lý/đăng ký kinh doanh",
+      "idFront": "CCCD mặt trước",
+      "idBack": "CCCD mặt sau"
+    },
+    "fileHints": {
+      "businessDoc": "Chấp nhận JPG/PNG/PDF, tối đa 10MB.",
+      "idCard": "Chấp nhận JPG/PNG, tối đa 10MB."
+    },
+    "validation": {
+      "requiredFields": "Vui lòng nhập đầy đủ thông tin bắt buộc.",
+      "requiredBusinessDoc": "Vui lòng tải lên tài liệu pháp lý/đăng ký kinh doanh.",
+      "requiredIdFront": "Vui lòng tải lên ảnh CCCD mặt trước.",
+      "requiredIdBack": "Vui lòng tải lên ảnh CCCD mặt sau.",
+      "invalidFileType": "Định dạng tệp không hợp lệ.",
+      "fileSizeLimit": "Dung lượng tệp tối đa 10MB."
+    }
+  },
+  "menu": {
+    "statistics": "Báo cáo",
+    "balanceManagement": "Quản lý ví",
+    "storeList": "Danh mục cửa hàng",
+    "merchantList": "Danh sách đối tác",
+    "transactionList": "Giao dịch thanh toán",
+    "invoiceList": "Danh sách đề xuất",
+    "requestManagement": "Yêu cầu xử lý",
+    "addMoney": "Cộng trừ ví",
+    "setting": "Cấu hình hệ thống",
+    "topup": "Nạp tiền",
+    "role": "Quản lý nhóm quyền",
+    "payout": "Vận hành chi hộ",
+    "product": {
+      "main": "Sản phẩm",
+      "list": "Quản lý sản phẩm",
+      "category": "Quản lý danh mục"
+    },
+    "account": {
+      "menu": "Tài khoản",
+      "submenu1": "Quản lý tài khoản"
+    }
+  },
+  "statistics": {
+    "title": "Báo cáo",
+    "filter": {
+      "1": {
+        "title": "Cửa hàng",
+        "placeholder": "Nhập tên cửa hàng"
+      },
+      "2": {
+        "title": "Thời gian"
+      },
+      "3": {
+        "title": "Doanh nghiệp",
+        "placeholder": "Nhập tên doanh nghiệp"
+      },
+      "4": {
+        "title": "Phương thức",
+        "placeholder": "Chọn phương thức"
+      }
+    },
+    "card": {
+      "1": "Tổng doanh thu",
+      "2": "Doanh thu hôm nay",
+      "3": "Tổng số lượng giao dịch",
+      "4": "Số lượng giao dịch hôm nay"
+    },
+    "cardShort": {
+      "1": "Doanh thu tổng",
+      "2": "Hôm nay",
+      "3": "GD tổng",
+      "4": "GD hôm nay"
+    },
+    "group": {
+      "revenue": "Doanh thu",
+      "transactionCount": "Số lượng giao dịch"
+    },
+    "summaryScope": {
+      "total": "Tổng",
+      "today": "Hôm nay"
+    },
+    "summaryPanel": {
+      "title": "Tổng quan nhanh",
+      "description": "Các chỉ số chính được cập nhật theo bộ lọc hiện tại."
+    },
+    "table": {
+      "1": "Tên cửa hàng",
+      "2": "Doanh nghiệp",
+      "3": "Doanh thu hôm nay",
+      "4": "Số lượng giao dịch hôm nay",
+      "5": "Tổng doanh thu",
+      "6": "Tổng số lượng giao dịch"
+    }
+  },
+  "store": {
+    "title": "Danh mục cửa hàng",
+    "create": {
+      "title": "Tạo cửa hàng",
+      "button": "Tạo cửa hàng",
+      "success": "Tạo cửa hàng thành công",
+      "form": {
+        "1": {
+          "label": "Tên cửa hàng",
+          "error": "Vui lòng nhập tên cửa hàng!",
+          "placeholder": "Nhập tên cửa hàng"
+        },
+        "2": {
+          "label": "Doanh nghiệp",
+          "error": "Vui lòng nhập tên doanh nghiệp!",
+          "placeholder": "Nhập tên doanh nghiệp"
+        },
+        "5": {
+          "label": "Hình ảnh cửa hàng",
+          "error1_1": "Bạn chỉ có thể tải lên định dạng jpeg hoặc png!",
+          "error1": "Bạn chỉ có thể tải lên định dạng jpeg hoặc png hoặc pdf!",
+          "error2": "Dung lượng ảnh phải nhỏ hơn 10MB!"
+        }
+      }
+    },
+    "filter": {
+      "1": {
+        "title": "Cửa hàng",
+        "placeholder": "Nhập tên cửa hàng"
+      },
+      "2": {
+        "title": "Doanh nghiệp",
+        "placeholder": "Nhập tên doanh nghiệp"
+      },
+      "4": {
+        "title": "Thời gian tạo"
+      },
+      "5": {
+        "title": "Mã cửa hàng",
+        "placeholder": "Nhập mã cửa hàng"
+      },
+      "6": {
+        "title": "Số tài khoản",
+        "placeholder": "Nhập số tài khoản"
+      },
+      "5_1": {
+        "title": "Terminal ID",
+        "placeholder": "Nhập terminal id"
+      }
+    },
+    "table": {
+      "1": "STT",
+      "2": "Mã doanh nghiệp",
+      "3": "Tên doanh nghiệp",
+      "4": "Mã cửa hàng",
+      "5": "Tên cửa hàng",
+      "6": "Tên viết tắt",
+      "7": "Mã QRCode",
+      "8": "Số tài khoản",
+      "9": "Địa chỉ",
+      "10": "Hotline",
+      "11": "Ngành nghề",
+      "12": "Trạng thái",
+      "13": "Hình ảnh cửa hàng",
+      "14": "Thời gian tạo",
+      "15": "Thao tác",
+      "5_1": "Terminal ID"
+    },
+    "detail": {
+      "title": "Chi tiết cửa hàng",
+      "success": "Cập nhật cửa hàng thành công",
+      "form": {
+        "1": {
+          "label": "Mã cửa hàng"
+        },
+        "2": {
+          "label": "Terminal ID"
+        },
+        "3": {
+          "label": "Tên cửa hàng",
+          "placeholder": "Nhập tên cửa hàng"
+        },
+        "4": {
+          "label": "Tên viết tắt",
+          "placeholder": "Nhập tên viết tắt"
+        },
+        "5": {
+          "label": "QR Code"
+        },
+        "6": {
+          "label": "Số tài khoản",
+          "placeholder": "Nhập số tài khoản"
+        },
+        "8": {
+          "label": "Hotline",
+          "placeholder": "Nhập hotline"
+        },
+        "9": {
+          "label": "Ngành nghề",
+          "placeholder": "Chọn ngành nghề"
+        },
+        "10": {
+          "label": "Trạng thái"
+        },
+        "11": {
+          "label": "Hình ảnh cửa hàng"
+        }
+      }
+    }
+  },
+  "transaction": {
+    "title": "Giao dịch thanh toán",
+    "filter": {
+      "1": {
+        "title": "Cửa hàng",
+        "placeholder": "Nhập tên cửa hàng"
+      },
+      "2": {
+        "title": "Doanh nghiệp",
+        "placeholder": "Nhập tên doanh nghiệp"
+      },
+      "3": {
+        "title": "Mã giao dịch",
+        "placeholder": "Nhập mã giao dịch"
+      },
+      "4": {
+        "title": "Trạng thái thanh toán",
+        "placeholder": "Chọn trạng thái"
+      },
+      "5": {
+        "title": "Số tài khoản",
+        "placeholder": "Nhập số tài khoản"
+      },
+      "6": {
+        "title": "Thời gian tạo"
+      },
+      "7": {
+        "title": "Phương thức",
+        "placeholder": "Chọn phương thức"
+      },
+      "8": {
+        "title": "Mã đối tác",
+        "placeholder": "Nhập mã đối tác"
+      },
+      "9": {
+        "title": "Mã NCC",
+        "placeholder": "Nhập mã NCC"
+      },
+      "10": {
+        "title": "Số tài khoản người chuyển",
+        "placeholder": "Nhập số tài khoản người chuyển"
+      },
+      "2_1": {
+        "title": "Nhà cung cấp",
+        "placeholder": "Chọn nhà cung cấp"
+      }
+    },
+    "table": {
+      "0": "Thời gian tạo",
+      "1": "Thời gian thanh toán",
+      "2": "Mã giao dịch",
+      "3": "Mã đối tác",
+      "4": "Mã GD ngân hàng",
+      "5": "Tên doanh nghiệp",
+      "6": "Số tiền",
+      "7": "Phí",
+      "8": "Số tiền thực nhận",
+      "9": "PTTT",
+      "10": "Số tài khoản",
+      "11": "Nội dung thanh toán",
+      "12": "Cửa hàng thanh toán",
+      "13": "Trạng thái thanh toán",
+      "14": "Trạng thái đối soát",
+      "15": "Nhà cung cấp",
+      "16": "Thao tác",
+      "3_1": "Mã NCC",
+      "9_1": "Loại QR"
+    },
+    "action": {
+      "button": "Re-IPN",
+      "option1": {
+        "content": "Bạn đang thực hiện re-ipn mã giao dịch {{transactionId}}. Bạn vẫn muốn tiếp tục chứ?"
+      }
+    },
+    "export": {
+      "last_month": "{{count}} tháng gần nhất",
+      "custom": "Tùy chọn",
+      "custom_title": "Chọn thời gian xuất"
+    },
+    "detail": {
+      "1": "Thời gian tạo",
+      "2": "Mô tả",
+      "3": "Trạng thái",
+      "4": "PTTT",
+      "title": "Mã giao dịch:",
+      "noData": "(Không có)",
+      "table": {
+        "1": "Nguồn",
+        "2": "Mô tả",
+        "3": "Dữ liệu",
+        "4": "Thời gian tạo"
+      }
+    },
+    "createOrder": {
+      "title": "Khớp giao dịch",
+      "success": "Khớp giao dịch thành công",
+      "single": "Khớp giao dịch đơn",
+      "batch": {
+        "title": "Khớp theo file",
+        "description": "Tải lên tệp Excel (.xlsx) chứa danh sách giao dịch cần khớp.",
+        "upload": "Tải lên tệp",
+        "noFile": "Vui lòng chọn tệp trước khi gửi.",
+        "submit": "Gửi",
+        "resultTitle": "Kết quả khớp giao dịch",
+        "successList": "Mã khớp thành công",
+        "failedList": "Mã khớp thất bại",
+        "fileTooLarge": "Dung lượng tệp vượt quá {maxSize}. Vui lòng chọn tệp nhỏ hơn."
+      },
+      "form": {
+        "1": {
+          "label": "Terminal ID",
+          "placeholder": "Nhập terminal id",
+          "error": "Vui lòng nhập terminal id"
+        },
+        "2": {
+          "label": "Số tài khoản",
+          "placeholder": "Nhập số tài khoản",
+          "error": "Vui lòng nhập số tài khoản"
+        },
+        "3": {
+          "label": "Mã ngân hàng",
+          "placeholder": "Nhập mã ngân hàng",
+          "error": "Vui lòng nhập mã ngân hàng"
+        },
+        "4": {
+          "label": "Nội dung chuyển",
+          "placeholder": "Nhập nội dung chuyển",
+          "error": "Vui lòng nhập nội dung chuyển"
+        },
+        "5": {
+          "label": "Số tiền",
+          "placeholder": "Nhập số tiền",
+          "error": "Vui lòng nhập số tiền"
+        },
+        "6": {
+          "label": "Thời gian chuyển",
+          "placeholder": "Chọn thời gian chuyển",
+          "error": "Vui lòng chọn thời gian chuyển"
+        },
+        "7": {
+          "label": "Số tài khoản chuyển",
+          "placeholder": "Nhập số tài khoản chuyển",
+          "error": "Vui lòng nhập số tài khoản chuyển"
+        },
+        "8": {
+          "label": "Ngân hàng chuyển",
+          "placeholder": "Chọn ngân hàng chuyển",
+          "error": "Vui lòng chọn ngân hàng chuyển"
+        },
+        "9": {
+          "label": "Tên người chuyển",
+          "placeholder": "Nhập tên người chuyển",
+          "error": "Vui lòng nhập tên người chuyển"
+        },
+        "11": {
+          "label": "Mã đơn hàng",
+          "placeholder": "Nhập mã đơn hàng",
+          "error": "Vui lòng nhập mã đơn hàng"
+        }
+      }
+    },
+    "refundOrder": {
+      "title": "Hoàn giao dịch",
+      "success": "Hoàn giao dịch thành công",
+      "form": {
+        "1": {
+          "label": "Số tiền",
+          "placeholder": "Nhập số tiền",
+          "error": "Vui lòng nhập số tiền!"
+        },
+        "2": {
+          "label": "Mã đơn hàng",
+          "placeholder": "Nhập mã đơn hàng",
+          "error": "Vui lòng nhập mã đơn hàng!"
+        },
+        "3": {
+          "label": "Lý do",
+          "placeholder": "Nhập lý do",
+          "error": "Vui lòng nhập lý do!"
+        },
+        "4": {
+          "label": "Mã ngân hàng",
+          "placeholder": "Nhập mã ngân hàng",
+          "error": "Vui lòng nhập mã ngân hàng!"
+        }
+      }
+    }
+  },
+  "payout": {
+    "title": "Vận hành chi hộ",
+    "filter": {
+      "1": {
+        "title": "Doanh nghiệp",
+        "placeholder": "Nhập tên doanh nghiệp"
+      },
+      "2": {
+        "title": "Mã giao dịch",
+        "placeholder": "Nhập mã giao dịch"
+      },
+      "3": {
+        "title": "Mã GD đối tác",
+        "placeholder": "Nhập mã GD đối tác"
+      },
+      "4": {
+        "title": "Số tài khoản",
+        "placeholder": "Nhập số tài khoản"
+      },
+      "5": {
+        "title": "Trạng thái",
+        "placeholder": "Chọn trạng thái"
+      },
+      "6": {
+        "title": "Thời gian tạo"
+      },
+      "1_1": {
+        "title": "Nhà cung cấp",
+        "placeholder": "Chọn nhà cung cấp"
+      },
+      "3_1": {
+        "title": "Mã GD ngân hàng",
+        "placeholder": "Nhập mã GD ngân hàng"
+      },
+      "7": {
+        "title": "Số tài khoản người chuyển",
+        "placeholder": "Nhập số tài khoản người chuyển"
+      }
+    },
+    "card": {
+      "1": "Tổng số tiền chi hộ",
+      "2": "Tổng số lượng giao dịch chi hộ"
+    },
+    "cardShort": {
+      "1": "Tổng tiền",
+      "2": "Số giao dịch"
+    },
+    "table": {
+      "1": "Thời gian giao dịch",
+      "2": "Tên doanh nghiệp",
+      "3": "MC ID",
+      "4": "Mã giao dịch",
+      "5": "Mã GD đối tác",
+      "6": "Số tiền chuyển",
+      "7": "Phí",
+      "8": "Số tiền thực chi",
+      "9": "Nội dung",
+      "10": "Số tài khoản",
+      "11": "Tên tài khoản",
+      "12": "Ngân hàng nhận",
+      "13": "Ngân hàng chuyển",
+      "14": "Mã GD ngân hàng",
+      "15": "Mã lỗi ngân hàng",
+      "16": "Lý do lỗi",
+      "17": "Thời gian duyệt",
+      "18": "Thời gian hoàn thành",
+      "19": "Trạng thái",
+      "20": "Thao tác"
+    },
+    "detail": {
+      "1": "Thời gian tạo",
+      "2": "Trạng thái",
+      "title": "Mã giao dịch:",
+      "table": {
+        "1": "Nguồn",
+        "2": "Mô tả",
+        "3": "Dữ liệu",
+        "4": "Thời gian tạo"
+      }
+    },
+    "action": {
+      "button": "Cập nhật",
+      "button2": "Chi tiết",
+      "button3": "Re-IPN",
+      "modal": {
+        "1": "Cập nhật trạng thái giao dịch",
+        "2": "Mã giao dịch",
+        "3": "Trạng thái",
+        "4": "Chọn trạng thái",
+        "5": "Mã ngân hàng",
+        "6": "Nhập mã GD ngân hàng",
+        "error1": "Vui lòng nhập trạng thái!",
+        "error2": "Vui lòng nhập mã ngân hàng!"
+      },
+      "option1": {
+        "content": "Bạn đang thực hiện re-ipn mã giao dịch {{transactionId}}. Bạn vẫn muốn tiếp tục chứ?"
+      }
+    },
+    "transfer": {
+      "button": "Khởi tạo",
+      "title": "Tạo lệnh chuyển tiền",
+      "success": "Tạo lệnh chuyển tiền thành công",
+      "form": {
+        "1": {
+          "label": "Doanh nghiệp",
+          "placeholder": "Mặc định là Hệ thống",
+          "placeholder_1": "Chọn doanh nghiệp",
+          "error": "Vui lòng chọn doanh nghiệp!"
+        },
+        "2": {
+          "label": "Số tiền",
+          "placeholder": "Nhập số tiền",
+          "extra": "Số dư Ví: {{money}}",
+          "error": "Vui lòng nhập số tiền!",
+          "error2": "Số dư Ví không đủ!"
+        },
+        "3": {
+          "label": "Ngân hàng",
+          "placeholder": "Nhập ngân hàng",
+          "error": "Vui lòng chọn ngân hàng!"
+        },
+        "4": {
+          "label": "Số tài khoản",
+          "placeholder": "Nhập số tài khoản",
+          "error": "Vui lòng nhập số tài khoản!"
+        },
+        "5": {
+          "label": "Tên tài khoản",
+          "placeholder": "Nhập tên tài khoản",
+          "error": "Vui lòng nhập tên tài khoản!"
+        },
+        "6": {
+          "label": "Nội dung",
+          "placeholder": "Nhập nội dung",
+          "error": "Vui lòng nhập nội dung!"
+        },
+        "1_1": {
+          "label": "Nhà cung cấp",
+          "placeholder": "Chọn nhà cung cấp",
+          "error": "Vui lòng chọn nhà cung cấp!"
+        },
+        "1_2": {
+          "label": "API Keys",
+          "placeholder": "Chọn api keys",
+          "error": "Vui lòng chọn api keys!"
+        }
+      },
+      "single": "Chuyển tiền đơn",
+      "batch": {
+        "title": "Chuyển tiền lô",
+        "success": "Chuyển tiền thành công!",
+        "description": "Vui lòng tải lên tệp Excel (.xlsx) hoặc CSV (.csv) chứa danh sách giao dịch cần chuyển tiền.",
+        "upload": "Tải lên tệp",
+        "noFile": "Vui lòng chọn tệp trước khi gửi.",
+        "submit": "Gửi",
+        "fileTooLarge": "Dung lượng tệp vượt quá {maxSize}. Vui lòng chọn tệp nhỏ hơn."
+      }
+    }
+  },
+  "account": {
+    "create": {
+      "title": "Tạo tài khoản",
+      "form": {
+        "1": {
+          "label": "Họ và tên",
+          "placeholder": "Nhập họ và tên",
+          "error1": "Vui lòng nhập họ và tên!",
+          "error2": "Độ dài quá kí tự quy định!"
+        },
+        "2": {
+          "label": "Tên đăng nhập",
+          "placeholder": "Nhập tên đăng nhập",
+          "error": "Vui lòng nhập tên đăng nhập"
+        },
+        "3": {
+          "label": "Chức vụ",
+          "placeholder": "Chọn chức vụ"
+        },
+        "4": {
+          "label": "Kích hoạt tài khoản"
+        },
+        "5": {
+          "label": "Doanh nghiệp",
+          "placeholder": "Chọn doanh nghiệp"
+        },
+        "6": {
+          "label": "Mật khẩu",
+          "placeholder": "Nhập mật khẩu",
+          "error": "Vui lòng nhập mật khẩu"
+        },
+        "7": {
+          "label": "Nhập lại mật khẩu",
+          "placeholder": "Nhập mật khẩu",
+          "error": "Vui lòng nhập giá trị trùng khớp với mật khẩu đã nhập"
+        }
+      }
+    },
+    "title": "Quản lý tài khoản",
+    "table": {
+      "1": "Tên đăng nhập",
+      "2": "Doanh nghiệp",
+      "3": "Chức vụ",
+      "4": "Trạng thái",
+      "5": "Thao tác"
+    },
+    "isDelete": "Bạn có muốn xóa tài khoản này?",
+    "update": {
+      "title": "Cập nhật tài khoản",
+      "tab1": {
+        "title": "Thông tin",
+        "form": {
+          "1": {
+            "label": "Họ và tên",
+            "placeholder": "Nhập họ và tên",
+            "error1": "Vui lòng nhập họ và tên!",
+            "error2": "Độ dài quá kí tự quy định!"
+          },
+          "2": {
+            "label": "Tên đăng nhập",
+            "error": "Vui lòng nhập tên đăng nhập"
+          },
+          "3": {
+            "label": "Chức vụ",
+            "placeholder": "Chọn chức vụ"
+          },
+          "4": {
+            "label": "Kích hoạt tài khoản"
+          },
+          "5": {
+            "label": "Doanh nghiệp"
+          },
+          "6": {
+            "label": "Mật khẩu",
+            "placeholder": "Nhập mật khẩu"
+          },
+          "7": {
+            "label": "Nhập lại mật khẩu",
+            "placeholder": "Nhập lại mật khẩu",
+            "error": "Vui lòng nhập giá trị trùng khớp với mật khẩu đã nhập"
+          },
+          "success": "Cập nhật tài khoản thành công"
+        }
+      },
+      "tab2": {
+        "title": "Nhóm quyền"
+      }
+    }
+  },
+  "merchant": {
+    "title": "Danh sách đối tác",
+    "create": {
+      "title": "Tạo đối tác",
+      "button": "Tạo đối tác",
+      "success": "Tạo đối tác thành công",
+      "form": {
+        "1": {
+          "label": "Tên đối tác",
+          "error": "Vui lòng nhập tên đối tác!",
+          "placeholder": "Nhập tên đối tác"
+        },
+        "2": {
+          "label": "Tên người liên hệ",
+          "error": "Vui lòng nhập tên người liên hệ!",
+          "placeholder": "Nhập tên người liên hệ"
+        },
+        "3": {
+          "label": "Số điện thoại liên hệ",
+          "error": "Vui lòng nhập số điện thoại liên hệ!",
+          "error2": "Số điện thoại không hợp lệ!",
+          "placeholder": "Nhập số điện thoại liên hệ"
+        },
+        "4": {
+          "label": "Mã người giới thiệu (nếu có)",
+          "placeholder": "Nhập mã người giới thiệu"
+        }
+      }
+    },
+    "filter": {
+      "1": {
+        "title": "Tên đối tác",
+        "placeholder": "Nhập tên đối tác"
+      },
+      "2": {
+        "title": "ID đối tác",
+        "placeholder": "Nhập ID đối tác"
+      },
+      "3": {
+        "title": "Nhân viên phụ trách",
+        "placeholder": "Chọn nhân viên"
+      },
+      "4": {
+        "title": "SDT liên hệ",
+        "placeholder": "Nhập SDT liên hệ"
+      },
+      "5": {
+        "title": "Trạng thái",
+        "placeholder": "Chọn trạng thái"
+      },
+      "6": {
+        "title": "Ngày đăng ký"
+      }
+    },
+    "table": {
+      "1": "Thời gian đăng ký",
+      "2": "ID đối tác",
+      "3": "Tên đối tác",
+      "4": "Người liên hệ",
+      "5": "SDT liên hệ",
+      "6": "Trạng thái",
+      "7": "Nhân viên phụ trách",
+      "8": "Thao tác"
+    },
+    "detail": {
+      "title": "Chi tiết đối tác",
+      "tab1": {
+        "title": "Thông tin",
+        "form": {
+          "1": {
+            "label": "Tên đối tác",
+            "placeholder": "Nhập tên đối tác"
+          },
+          "2": {
+            "label": "Tên người liên hệ",
+            "placeholder": "Nhập tên người liên hệ"
+          },
+          "3": {
+            "label": "Số điện thoại liên hệ",
+            "placeholder": "Nhập số điện thoại liên hệ"
+          },
+          "4": {
+            "label": "Email",
+            "placeholder": "Nhập email"
+          },
+          "6": {
+            "label": "Mã giới thiệu",
+            "placeholder": "Nhập mã giới thiệu"
+          },
+          "7": {
+            "label": "Hình đại diện (logo)"
+          },
+          "8": {
+            "label": "Loại hình kinh doanh"
+          }
+        }
+      },
+      "tab2": {
+        "title": "Định danh",
+        "form": {
+          "1": {
+            "label": "Mã số thuế",
+            "placeholder": "Nhập mã số thuế"
+          },
+          "2": {
+            "label": "Giấy phép ĐKKD"
+          },
+          "3": {
+            "label": "Người đại diện",
+            "placeholder": "Nhập người đại diện"
+          },
+          "4": {
+            "label": "Chức vụ",
+            "placeholder": "Nhập chức vụ"
+          },
+          "5": {
+            "label": "Hình ảnh CCCD 2 mặt của người đại diện",
+            "label1": "Mặt trước",
+            "label2": "Mặt sau"
+          }
+        }
+      },
+      "tab3": {
+        "title": "Hợp đồng",
+        "form": {
+          "1": {
+            "label": "File hợp đồng"
+          },
+          "2": {
+            "label": "Xác nhận kích hoạt tài khoản đối tác"
+          },
+          "3": {
+            "label": "Xác nhận đối tác không đủ điều kiện để đăng ký"
+          }
+        }
+      },
+      "tab4": {
+        "title": "Phí",
+        "table": {
+          "payment": {
+            "1": "Phương thức",
+            "2": {
+              "title": "Loại QR",
+              "placeholder": "Chọn loại QR"
+            },
+            "3": "Tên phương thức",
+            "4": {
+              "title": "Nhà cung cấp",
+              "placeholder": "Chọn nhà cung cấp"
+            },
+            "5": "Phí cố định",
+            "6": "Phí %",
+            "7": "Phí hoa hồng",
+            "title": "Phí thanh toán",
+            "2_1": {
+              "title": "Số tiền",
+              "placeholder": "Nhập số tiền"
+            }
+          },
+          "payout": {
+            "1": {
+              "title": "Nhà cung cấp"
+            },
+            "2": "Phí cố định",
+            "3": "Phí %",
+            "title": "Phí chuyển tiền"
+          }
+        }
+      },
+      "tab5": {
+        "title": "Thời gian đối soát",
+        "form": {
+          "1": {
+            "label": "Ngày lên lệnh đối soát",
+            "note": "Nếu = 0 thì là chuyển tiền ngay",
+            "placeholder": "Nhập số ngày",
+            "suffix": " ngày",
+            "tooltip": "Ngày lên lệnh đối soát (T+? ngày)"
+          },
+          "2": {
+            "label": "Giờ lên lệnh đối soát",
+            "placeholder": "Nhập số giờ",
+            "suffix": " giờ",
+            "tooltip": "Giờ lên lệnh đối soát (0h-23h)"
+          },
+          "3": {
+            "label": "Giờ lên lệnh chuyển tiền đối soát",
+            "placeholder": "Nhập số giờ",
+            "suffix": " giờ",
+            "tooltip": "Giờ lên lệnh chuyển tiền đối soát (0h-23h)"
+          }
+        }
+      },
+      "tab6": {
+        "form": {
+          "1": {
+            "label": "Public Key của đối tác",
+            "placeholder": "Nhập public key của đối tác"
+          },
+          "2": {
+            "label": "URL callback thu hộ",
+            "placeholder": "Nhập URL callback thu hộ"
+          },
+          "3": {
+            "label": "URL callback chi hộ",
+            "placeholder": "Nhập URL callback chi hộ"
+          }
+        }
+      }
+    }
+  },
+  "invoice": {
+    "list": {
+      "title": "Danh sách đề xuất chi phí"
+    },
+    "type": {
+      "INVOICE": "Thanh toán",
+      "ADVANCE_REQUEST": "Tạm ứng",
+      "ADVANCE_PAYMENT": "Hoàn ứng"
+    },
+    "detail": {
+      "title": "Chi tiết đề xuất #{{id}}",
+      "not_found": "Không tìm thấy đề xuất",
+      "history": "Lịch sử thao tác",
+      "history_description": "Mô tả",
+      "history_state": "Trạng thái",
+      "history_by": "Người thực hiện",
+      "history_time": "Thời gian",
+      "history_data": "Dữ liệu"
+    },
+    "create": {
+      "title": "Tạo đề xuất chi phí",
+      "submit": "Tạo đề xuất",
+      "success": "Tạo đề xuất thành công"
+    },
+    "update": {
+      "title": "Cập nhật đề xuất #{{id}}",
+      "not_found": "Không tìm thấy đề xuất",
+      "success": "Cập nhật đề xuất chi phí thành công"
+    },
+    "form": {
+      "type": "Loại đề xuất",
+      "type_placeholder": "Chọn loại đề xuất",
+      "partner": "Đối tác",
+      "partner_placeholder": "Chọn đối tác",
+      "description": "Mô tả",
+      "description_placeholder": "Nhập mô tả chi phí",
+      "amount": "Số tiền",
+      "amount_placeholder": "Nhập số tiền",
+      "status": "Trạng thái",
+      "status_placeholder": "Chọn trạng thái",
+      "reason": "Lý do",
+      "reason_placeholder": "Nhập lý do thay đổi trạng thái",
+      "rejectReason": "Lý do từ chối",
+      "rejectReasonPlaceholder": "Nhập lý do từ chối",
+      "attachments": "Tệp đính kèm",
+      "invoice_info": "Thông tin đề xuất",
+      "beneficiary_info": "Thông tin người thụ hưởng",
+      "transaction_info": "Thông tin giao dịch",
+      "reject_reason": "Lý do từ chối",
+      "account_name": "Tên tài khoản",
+      "account_name_placeholder": "Nhập tên tài khoản",
+      "account_number": "Số tài khoản",
+      "account_number_placeholder": "Nhập số tài khoản",
+      "bank_name": "Ngân hàng",
+      "bank_name_placeholder": "Chọn ngân hàng",
+      "supplier": "Nhà cung cấp",
+      "supplier_placeholder": "Chọn nhà cung cấp",
+      "api_key": "API Key",
+      "api_key_placeholder": "Chọn API key",
+      "bank_transaction": "Mã giao dịch ngân hàng"
+    },
+    "status": {
+      "title": "Thông tin trạng thái",
+      "requested": "Đề xuất",
+      "processed": "Đã xử lý",
+      "rejected": "Từ chối",
+      "unknown": "Không xác định"
+    },
+    "filter": {
+      "type": "Loại đề xuất",
+      "type_placeholder": "Chọn loại đề xuất",
+      "id": "Mã đề xuất",
+      "id_placeholder": "Nhập mã đề xuất",
+      "partner": "Đối tác",
+      "partner_placeholder": "Chọn đối tác",
+      "status": "Trạng thái",
+      "status_placeholder": "Chọn trạng thái",
+      "date": "Thời gian tạo"
+    },
+    "validation": {
+      "type_required": "Vui lòng chọn loại đề xuất",
+      "partner_required": "Vui lòng chọn đối tác",
+      "description_required": "Vui lòng nhập mô tả",
+      "amount_required": "Vui lòng nhập số tiền",
+      "status_required": "Vui lòng chọn trạng thái",
+      "account_name_required": "Vui lòng nhập tên tài khoản",
+      "account_number_required": "Vui lòng nhập số tài khoản",
+      "bank_name_required": "Vui lòng nhập tên ngân hàng",
+      "rejectReasonRequired": "Vui lòng nhập lý do từ chối",
+      "bankTransactionRequired": "Vui lòng nhập mã giao dịch ngân hàng",
+      "supplier_required": "Vui lòng chọn nhà cung cấp",
+      "api_key_required": "Vui lòng chọn API key"
+    },
+    "column": {
+      "id": "Mã đề xuất",
+      "type": "Loại đề xuất",
+      "bankTransaction": "Mã GD ngân hàng",
+      "partner": "Đối tác",
+      "creator": "Người tạo",
+      "amount": "Số tiền",
+      "description": "Mô tả",
+      "status": "Trạng thái",
+      "createdAt": "Ngày tạo",
+      "action": "Thao tác"
+    },
+    "detection": {
+      "failed": "Không thể xác định thông tin tài khoản. Vui lòng kiểm tra và nhập thông tin thủ công.",
+      "error": "Lỗi khi xác định thông tin tài khoản. Vui lòng thử lại.",
+      "no_bank_selected": "Vui lòng chọn ngân hàng trước.",
+      "no_account_number": "Vui lòng nhập số tài khoản trước."
+    },
+    "action": {
+      "update": "Cập nhật",
+      "reject": "Từ chối",
+      "complete": "Duyệt",
+      "refund": "Hoàn ứng",
+      "preview": "Xem chứng từ",
+      "download": "Tải chứng từ"
+    },
+    "modal": {
+      "confirm": "Xác nhận",
+      "cancel": "Hủy bỏ",
+      "rejectTitle": "Từ chối đề xuất #{{id}}",
+      "completeTitle": "Duyệt đề xuất #{{id}}",
+      "printPreview": "Xem trước chứng từ #{{id}}"
+    }
+  },
+  "balance": {
+    "title": "Quản lý ví",
+    "filter": {
+      "title": "Doanh nghiệp",
+      "placeholder": "Chọn doanh nghiệp"
+    },
+    "balance": "Số dư Ví",
+    "reload": "Tải lại",
+    "reloadAria": "Tải lại số dư ví",
+    "change": {
+      "title": "Cộng trừ ví",
+      "succes": "Cập nhật số dư thành công",
+      "form": {
+        "1": {
+          "label": "Thao tác",
+          "placeholder": "(Cộng hoặc Trừ)",
+          "error": "Vui lòng chọn thao tác!",
+          "add": "Cộng (+)",
+          "subtract": "Trừ (-)"
+        },
+        "2": {
+          "label": "Doanh nghiệp",
+          "placeholder": "Chọn doanh nghiệp",
+          "error": "Vui lòng chọn doanh nghiệp!"
+        },
+        "3": {
+          "label": "Số tiền",
+          "placeholder": "Nhập số tiền",
+          "error": "Vui lòng nhập số tiền!"
+        },
+        "4": {
+          "label": "Mô tả",
+          "placeholder": "Nhập mô tả",
+          "error": "Vui lòng nhập mô tả!"
+        }
+      }
+    },
+    "history": {
+      "title": "Lịch sử giao dịch",
+      "filter": {
+        "1": {
+          "title": "Mã giao dịch",
+          "placeholder": "Nhập mã giao dịch"
+        },
+        "2": {
+          "title": "Loại giao dịch",
+          "placeholder": "Chọn loại giao dịch"
+        },
+        "3": {
+          "title": "Thời gian giao dịch"
+        }
+      },
+      "table": {
+        "1": "Thời gian",
+        "2": "Mã giao dịch",
+        "3": "Loại giao dịch",
+        "4": "Số tiền",
+        "5": "Số dư",
+        "6": "Nội dung"
+      }
+    }
+  },
+  "topup": {
+    "title": "Nạp tiền",
+    "succes": "Nạp tiền thành công",
+    "form": {
+      "1": {
+        "label": "Mã FT",
+        "placeholder": "Mã FT",
+        "error": "Vui lòng nhập mã FT!"
+      },
+      "2": {
+        "label": "Doanh nghiệp",
+        "placeholder": "Chọn doanh nghiệp",
+        "error": "Vui lòng chọn doanh nghiệp!"
+      },
+      "3": {
+        "label": "Số tiền",
+        "placeholder": "Nhập số tiền",
+        "error": "Vui lòng nhập số tiền!"
+      },
+      "4": {
+        "label": "Mô tả",
+        "placeholder": "Nhập mô tả",
+        "error": "Vui lòng nhập mô tả!"
+      }
+    }
+  },
+  "role": {
+    "title": "Quản lý nhóm quyền",
+    "success": "Cập nhật nhóm quyền thành công",
+    "isDelete": "Bạn có muốn xóa nhóm quyền này không?",
+    "create": {
+      "title": "Tạo nhóm quyền",
+      "success": "Tạo nhóm quyền thành công",
+      "form": {
+        "1": {
+          "label": "Tên nhóm quyền",
+          "placeholder": "Nhập tên nhóm quyền",
+          "error": "Vui lòng nhập tên nhóm quyền"
+        },
+        "2": {
+          "error": "Vui lòng nhập chọn scope"
+        },
+        "check_all": "Tất cả"
+      }
+    },
+    "delete": {
+      "success": "Xóa nhóm quyền thành công"
+    },
+    "update": {
+      "title": "Cập nhật nhóm quyền"
+    },
+    "table": {
+      "1": "ID",
+      "2": "Tên",
+      "3": "Số lượng quyền",
+      "4": "Thao tác"
+    }
+  },
+  "setting": {
+    "title": "Cấu hình nâng cao",
+    "table": {
+      "1": "ID",
+      "2": "Key",
+      "3": "Giá trị",
+      "4": "Mô tả"
+    },
+    "filter": {
+      "1": {
+        "title": "Key",
+        "placeholder": "Nhập key để tìm kiếm"
+      }
+    },
+    "update": {
+      "title": "Cập nhật cấu hình #{{id}}",
+      "form": {
+        "1": {
+          "label": "Giá trị"
+        },
+        "2": {
+          "label": "Mô tả",
+          "placeholder": "Nhập mô tả"
+        }
+      }
+    }
+  },
+  "statement": {
+    "title": "Danh sách sao kê",
+    "filter": {
+      "1": {
+        "title": "Nhà cung cấp",
+        "placeholder": "Chọn nhà cung cấp",
+        "error": "Vui lòng chọn nhà cung cấp!"
+      },
+      "2": {
+        "title": "Thời gian tạo",
+        "error": "Vui lòng nhập thời gian!"
+      },
+      "3": {
+        "placeholder": "Chọn api keys",
+        "error": "Vui lòng chọn api keys!"
+      }
+    },
+    "table": {
+      "1": "Thời gian thanh toán",
+      "2": "Loại",
+      "3": "Số tiền",
+      "4": "Mã ngân hàng",
+      "5": "Mô tả",
+      "6": "Ngân hàng",
+      "7": "Số tài khoản",
+      "8": "Tên tài khoản"
+    }
+  },
+  "product": {
+    "list": {
+      "title": "Quản lý sản phẩm",
+      "table": {
+        "visibility": "Hiển thị"
+      },
+      "viewDetail": "Xem chi tiết",
+      "edit": "Chỉnh sửa",
+      "delete": "Xóa",
+      "deleteConfirm": "Xác nhận xóa sản phẩm",
+      "deleteContent": "Bạn có chắc chắn muốn xóa sản phẩm này không?",
+      "visibility": "Chuyển đổi trạng thái hiển thị của sản phẩm"
+    },
+    "filter": {
+      "productId": "Mã sản phẩm",
+      "enterProductId": "Nhập mã sản phẩm",
+      "category": "Danh mục",
+      "selectCategory": "Chọn danh mục",
+      "keyword": "Từ khóa",
+      "searchPlaceholder": "Tìm kiếm theo tên sản phẩm",
+      "status": "Trạng thái",
+      "selectStatus": "Chọn trạng thái"
+    },
+    "fields": {
+      "id": "ID",
+      "name": "Tên sản phẩm",
+      "category": "Danh mục",
+      "description": "Mô tả",
+      "price": "Giá tiền",
+      "status": "Trạng thái",
+      "images": "Hình ảnh sản phẩm"
+    },
+    "action": {
+      "create": "Tạo sản phẩm mới"
+    },
+    "create": {
+      "title": "Tạo sản phẩm mới",
+      "logging": "Đang tạo sản phẩm với dữ liệu:",
+      "error": "Đã xảy ra lỗi khi tạo sản phẩm. Vui lòng thử lại.",
+      "button": "Tạo sản phẩm",
+      "form": {
+        "name": "Tên sản phẩm",
+        "namePlaceholder": "Nhập tên sản phẩm",
+        "nameRequired": "Vui lòng nhập tên sản phẩm",
+        "category": "Danh mục sản phẩm",
+        "categoryPlaceholder": "Chọn danh mục",
+        "categoryRequired": "Vui lòng chọn danh mục sản phẩm",
+        "description": "Mô tả sản phẩm",
+        "descriptionPlaceholder": "Nhập mô tả sản phẩm",
+        "descriptionRequired": "Vui lòng nhập mô tả sản phẩm",
+        "images": "Hình ảnh sản phẩm",
+        "imagesRequired": "Vui lòng tải lên ít nhất một hình ảnh",
+        "price": "Giá tiền",
+        "pricePlaceholder": "Nhập giá tiền",
+        "priceRequired": "Vui lòng nhập giá tiền",
+        "status": "Trạng thái sản phẩm",
+        "statusRequired": "Vui lòng chọn trạng thái sản phẩm"
+      },
+      "success": "Tạo sản phẩm thành công",
+      "failed": "Đã xảy ra lỗi khi tạo sản phẩm"
+    },
+    "update": {
+      "title": "Cập nhật sản phẩm",
+      "logging": "Đang cập nhật sản phẩm với dữ liệu:",
+      "error": "Đã xảy ra lỗi khi cập nhật sản phẩm. Vui lòng thử lại.",
+      "button": "Cập nhật sản phẩm",
+      "form": {
+        "name": "Tên sản phẩm",
+        "namePlaceholder": "Nhập tên sản phẩm",
+        "nameRequired": "Vui lòng nhập tên sản phẩm",
+        "category": "Danh mục sản phẩm",
+        "categoryPlaceholder": "Chọn danh mục",
+        "categoryRequired": "Vui lòng chọn danh mục sản phẩm",
+        "description": "Mô tả sản phẩm",
+        "descriptionPlaceholder": "Nhập mô tả sản phẩm",
+        "descriptionRequired": "Vui lòng nhập mô tả sản phẩm",
+        "images": "Hình ảnh sản phẩm",
+        "price": "Giá tiền",
+        "pricePlaceholder": "Nhập giá tiền",
+        "priceRequired": "Vui lòng nhập giá tiền",
+        "status": "Trạng thái sản phẩm",
+        "statusRequired": "Vui lòng chọn trạng thái sản phẩm"
+      },
+      "success": "Cập nhật sản phẩm thành công",
+      "failed": "Đã xảy ra lỗi khi cập nhật sản phẩm"
+    },
+    "detail": {
+      "title": "Chi tiết sản phẩm",
+      "editButton": "Chỉnh sửa"
+    },
+    "delete": {
+      "success": "Xóa sản phẩm thành công",
+      "failed": "Đã xảy ra lỗi khi xóa sản phẩm"
+    },
+    "error": {
+      "fetchFailed": "Không thể lấy dữ liệu sản phẩm",
+      "createFailed": "Đã xảy ra lỗi khi tạo sản phẩm",
+      "updateFailed": "Đã xảy ra lỗi khi cập nhật sản phẩm",
+      "deleteFailed": "Đã xảy ra lỗi khi xóa sản phẩm",
+      "toggleStatusFailed": "Đã xảy ra lỗi khi thay đổi trạng thái sản phẩm",
+      "toggleVisibilityFailed": "Đã xảy ra lỗi khi thay đổi trạng thái hiển thị sản phẩm",
+      "notFound": "Không tìm thấy sản phẩm"
+    },
+    "status": {
+      "inStock": "Còn hàng",
+      "outOfStock": "Hết hàng"
+    }
+  },
+  "category": {
+    "error": {
+      "invalidId": "ID danh mục không hợp lệ",
+      "fetchFailed": "Không thể lấy dữ liệu danh mục",
+      "createFailed": "Đã xảy ra lỗi khi tạo danh mục",
+      "updateFailed": "Đã xảy ra lỗi khi cập nhật danh mục",
+      "deleteFailed": "Đã xảy ra lỗi khi xóa danh mục",
+      "toggleStatusFailed": "Đã xảy ra lỗi khi thay đổi trạng thái danh mục",
+      "notFound": "Không tìm thấy danh mục"
+    },
+    "list": {
+      "title": "Quản lý danh mục sản phẩm",
+      "table": {
+        "visibility": "Hiển thị"
+      },
+      "viewDetail": "Xem chi tiết",
+      "edit": "Chỉnh sửa",
+      "delete": "Xóa",
+      "deleteConfirm": "Xác nhận xóa danh mục",
+      "deleteContent": "Bạn có chắc chắn muốn xóa danh mục này không?",
+      "visibility": "Chuyển đổi trạng thái hiển thị của danh mục"
+    },
+    "detail": {
+      "title": "Chi tiết danh mục"
+    },
+    "filter": {
+      "categoryId": "Mã danh mục",
+      "enterCategoryId": "Nhập mã danh mục",
+      "keyword": "Từ khóa",
+      "searchPlaceholder": "Tìm kiếm theo tên danh mục"
+    },
+    "fields": {
+      "id": "ID",
+      "name": "Tên danh mục",
+      "description": "Mô tả",
+      "createdAt": "Ngày tạo",
+      "parentCategory": "Danh mục cha",
+      "subCategories": "Danh mục con",
+      "images": "Hình ảnh danh mục"
+    },
+    "action": {
+      "create": "Tạo danh mục mới"
+    },
+    "create": {
+      "title": "Tạo danh mục mới",
+      "button": "Tạo danh mục",
+      "success": "Tạo danh mục thành công",
+      "failed": "Tạo danh mục thất bại",
+      "form": {
+        "name": "Tên danh mục",
+        "namePlaceholder": "Nhập tên danh mục",
+        "nameRequired": "Vui lòng nhập tên danh mục",
+        "parent": "Danh mục cha",
+        "parentPlaceholder": "Chọn danh mục cha (nếu có)",
+        "description": "Mô tả danh mục",
+        "descriptionPlaceholder": "Nhập mô tả danh mục (tùy chọn)",
+        "images": "Hình ảnh danh mục"
+      }
+    },
+    "update": {
+      "title": "Cập nhật danh mục",
+      "button": "Cập nhật danh mục",
+      "success": "Cập nhật danh mục thành công",
+      "failed": "Cập nhật danh mục thất bại",
+      "invalidId": "ID danh mục không hợp lệ",
+      "form": {
+        "name": "Tên danh mục",
+        "namePlaceholder": "Nhập tên danh mục",
+        "nameRequired": "Vui lòng nhập tên danh mục",
+        "parent": "Danh mục cha",
+        "parentPlaceholder": "Chọn danh mục cha (nếu có)",
+        "images": "Hình ảnh danh mục"
+      }
+    }
+  },
+  "requestManagement": {
+    "action": {
+      "update": "Cập nhật",
+      "delete": "Xóa",
+      "process": "Xử lý"
+    },
+    "modal": {
+      "delete": {
+        "title": "Xác nhận xóa yêu cầu",
+        "content": "Bạn có chắc chắn muốn xóa yêu cầu {{ticketId}}?",
+        "warning": "Hành động này không thể hoàn tác."
+      },
+      "process": {
+        "title": "Xử lý yêu cầu",
+        "ticketInfo": "Thông tin yêu cầu",
+        "confirm": "Xử lý"
+      }
+    },
+    "message": {
+      "deleteSuccess": "Xóa yêu cầu thành công",
+      "deleteError": "Có lỗi xảy ra khi xóa yêu cầu",
+      "processSuccess": "Xử lý yêu cầu thành công",
+      "processError": "Có lỗi xảy ra khi xử lý yêu cầu",
+      "processingContentRequired": "Vui lòng nhập nội dung xử lý",
+      "fetchError": "Có lỗi xảy ra khi tải danh sách yêu cầu",
+      "createSuccess": "Tạo yêu cầu thành công",
+      "createError": "Có lỗi xảy ra khi tạo yêu cầu",
+      "updateSuccess": "Cập nhật yêu cầu thành công",
+      "updateError": "Có lỗi xảy ra khi cập nhật yêu cầu",
+      "getByIdError": "Có lỗi xảy ra khi tải thông tin yêu cầu"
+    },
+    "title": "Quản lý yêu cầu xử lý",
+    "createNew": "Tạo yêu cầu mới",
+    "editRequest": "Chỉnh sửa yêu cầu",
+    "table": {
+      "ticketId": "Mã yêu cầu",
+      "createdAt": "Thời gian tạo",
+      "processedAt": "Thời gian xử lý",
+      "partnerTransaction": "Mã GD đối tác",
+      "transactionId": "Mã giao dịch",
+      "service": "Loại giao dịch",
+      "merchantId": "Đối tác",
+      "requestContent": "Yêu cầu xử lý",
+      "reason": "Lý do xử lý",
+      "createdBy": "Người yêu cầu",
+      "processedBy": "Người xử lý",
+      "processingContent": "Nội dung xử lý",
+      "state": "Trạng thái",
+      "actions": "Thao tác"
+    },
+    "filter": {
+      "ticketId": "Mã yêu cầu",
+      "ticketIdPlaceholder": "Nhập mã yêu cầu",
+      "partnerTransaction": "Tìm kiếm",
+      "partnerTransactionPlaceholder": "Nhập mã GD / mã GD đối tác",
+      "state": "Trạng thái",
+      "statePlaceholder": "Chọn trạng thái",
+      "service": "Loại giao dịch",
+      "servicePlaceholder": "Chọn loại giao dịch",
+      "merchant": "Đối tác",
+      "merchantPlaceholder": "Chọn đối tác",
+      "createdAt": "Thời gian tạo",
+      "processedAt": "Thời gian xử lý"
+    },
+    "form": {
+      "ticketId": "Mã yêu cầu",
+      "partnerTransaction": "Mã GD đối tác",
+      "partnerTransactionPlaceholder": "Nhập mã giao dịch đối tác",
+      "partnerTransactionRequired": "Vui lòng nhập mã GD đối tác",
+      "service": "Loại giao dịch",
+      "servicePlaceholder": "Chọn loại giao dịch",
+      "serviceRequired": "Vui lòng chọn loại giao dịch",
+      "merchant": "Đối tác",
+      "merchantPlaceholder": "Chọn đối tác",
+      "merchantRequired": "Vui lòng chọn đối tác",
+      "transactionId": "Mã GD hệ thống",
+      "transactionIdPlaceholder": "Nhập mã giao dịch hệ thống",
+      "transactionIdRequired": "Vui lòng nhập mã GD hệ thống",
+      "requestContent": "Yêu cầu xử lý",
+      "requestContentPlaceholder": "Nhập nội dung yêu cầu xử lý",
+      "requestContentRequired": "Vui lòng nhập yêu cầu xử lý",
+      "reason": "Lý do xử lý",
+      "reasonPlaceholder": "Nhập lý do xử lý",
+      "reasonRequired": "Vui lòng nhập lý do xử lý",
+      "processingContent": "Nội dung xử lý",
+      "processingContentPlaceholder": "Nhập nội dung xử lý...",
+      "createdBy": "Người tạo",
+      "processedBy": "Người xử lý (dành cho kỹ thuật)"
+    },
+    "service": {
+      "payment": "Thu hộ",
+      "payout": "Chi hộ"
+    },
+    "state": {
+      "pending": "Chưa xử lý",
+      "processed": "Đã xử lý"
+    }
+  }
+}
